@@ -1,0 +1,81 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: test (Python ${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12", "3.13", "3.14"]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: pip install -e ".[dev]"
+      - run: ruff check .
+      - run: ruff format --check .
+      - run: mypy
+      - run: pytest --cov
+
+  other-systems:
+    name: test (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-latest]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+      - run: pip install -e ".[dev]"
+      - run: pytest
+
+  versions:
+    # the version comparators against dpkg itself, apk-tools' own test data and npm's semver package
+    name: version ordering against the reference tools
+    runs-on: ubuntu-latest
+    env:
+      APK_TOOLS_COMMIT: 84f46aecf4100b943c55eeab327da9ba28aff1d1
+      APK_VERSION_DATA_SHA256: daa0a0cd6ec90f42769398e9d01516d3665b61f37046a5dfd9cd7464982542b6
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+      - run: pip install -e .
+      - name: download apk-tools test data and npm semver
+        run: |
+          curl -fsSL -o version.data "https://raw.githubusercontent.com/alpinelinux/apk-tools/${APK_TOOLS_COMMIT}/test/unit/version.data"
+          echo "${APK_VERSION_DATA_SHA256}  version.data" | sha256sum -c -
+          mkdir -p semver && npm install --prefix semver semver@7.8.6
+      - run: python tools/check_versions.py --apk version.data --semver-dir semver --pairs 3000
+
+  docker:
+    name: docker image
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: docker build -t imgscan .
+      - name: demo scans, fail-on, measure, render, read-only database, self-scan (read-only root, no capabilities, no network)
+        run: tools/docker_e2e.sh imgscan
+
+  docker-pwsh:
+    name: docker flow from PowerShell
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: docker build -t imgscan .
+      - shell: pwsh
+        run: ./tools/docker_e2e.ps1 -Image imgscan

@@ -1,0 +1,22 @@
+# Public images measured by tools/run_real.ps1: one per line. Tags float; the digest actually scanned is recorded
+# in results/images.json. Older tags are on purpose: they carry known, fixed vulnerabilities.
+alpine:3.18
+alpine:3
+debian:11-slim
+debian:12-slim
+debian:13-slim
+ubuntu:22.04
+ubuntu:24.04
+python:3.9-slim
+python:3.14-slim
+python:3.12-alpine
+node:18-alpine
+node:22-slim
+nginx:1.24
+nginx:alpine
+redis:7.0
+postgres:15-alpine
+httpd:2.4
+memcached:1.6
+haproxy:2.8
+golang:1.22-alpine

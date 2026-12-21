@@ -1,0 +1,373 @@
+{
+    "date":  "2026-12-21",
+    "machine":  "12th Gen Intel(R) Core(TM) i7-12700H, 32 GB RAM, Docker Desktop",
+    "tools":  {
+                  "imgscan":  "1.0.0",
+                  "trivy":  "0.77.0",
+                  "grype":  "0.124.0"
+              },
+    "databases":  {
+                      "osv":  "export of 2026-12-20T15:15:39Z",
+                      "trivy":  "updated 2026-12-20T19:07:01.685488516Z",
+                      "grype":  "built 2026-12-20T06:18:31Z"
+                  },
+    "images":  [
+                   {
+                       "image":  "alpine:3.18",
+                       "slug":  "alpine-3.18",
+                       "digest":  "alpine@sha256:de0eb0b3f2a47ba1eb89389859a9bd88b28e82f5826b6969ad604979713c2d4f",
+                       "trap":  false,
+                       "size":  3521024,
+                       "seconds":  {
+                                       "imgscan":  0.6,
+                                       "trivy":  0.63,
+                                       "grype":  2.24
+                                   },
+                       "exit_codes":  [
+                                          0,
+                                          0,
+                                          0
+                                      ]
+                   },
+                   {
+                       "image":  "alpine:3",
+                       "slug":  "alpine-3",
+                       "digest":  "alpine@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e",
+                       "trap":  false,
+                       "size":  3991552,
+                       "seconds":  {
+                                       "imgscan":  0.61,
+                                       "trivy":  0.55,
+                                       "grype":  2.27
+                                   },
+                       "exit_codes":  [
+                                          0,
+                                          0,
+                                          0
+                                      ]
+                   },
+                   {
+                       "image":  "debian:11-slim",
+                       "slug":  "debian-11-slim",
+                       "digest":  "debian@sha256:e5b6442dd2e9684cf5e87d8338b5968f3b348636fc0be6d7850a381e3731a2bd",
+                       "trap":  false,
+                       "size":  32944128,
+                       "seconds":  {
+                                       "imgscan":  1.26,
+                                       "trivy":  1.97,
+                                       "grype":  3.55
+                                   },
+                       "exit_codes":  [
+                                          0,
+                                          0,
+                                          0
+                                      ]
+                   },
+                   {
+                       "image":  "debian:12-slim",
+                       "slug":  "debian-12-slim",
+                       "digest":  "debian@sha256:8fc23199a66929a35c183c2592c022cd5a99f07fd512fc0e1b9cee4b7329fe2c",
+                       "trap":  false,
+                       "size":  30642176,
+                       "seconds":  {
+                                       "imgscan":  1.12,
+                                       "trivy":  1.22,
+                                       "grype":  3.01
+                                   },
+                       "exit_codes":  [
+                                          0,
+                                          0,
+                                          0
+                                      ]
+                   },
+                   {
+                       "image":  "debian:13-slim",
+                       "slug":  "debian-13-slim",
+                       "digest":  "debian@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979",
+                       "trap":  false,
+                       "size":  31944704,
+                       "seconds":  {
+                                       "imgscan":  1.12,
+                                       "trivy":  1.61,
+                                       "grype":  3.17
+                                   },
+                       "exit_codes":  [
+                                          0,
+                                          0,
+                                          0
+                                      ]
+                   },
+                   {
+                       "image":  "ubuntu:22.04",
+                       "slug":  "ubuntu-22.04",
+                       "digest":  "ubuntu@sha256:f8094bc50f643efc04935a4bc01e4050c7e117cfaefc6653c8215aa876f7762f",
+                       "trap":  false,
+                       "size":  31892992,
+                       "seconds":  {
+                                       "imgscan":  1.54,
+                                       "trivy":  1.27,
+                                       "grype":  3.08
+                                   },
+                       "exit_codes":  [
+                                          0,
+                                          0,
+                                          0
+                                      ]
+                   },
+                   {
+                       "image":  "ubuntu:24.04",
+                       "slug":  "ubuntu-24.04",
+                       "digest":  "ubuntu@sha256:541f4bc68ba6724c7bbf055e3f8e9fd1be134f690a5521a22e7904249ed82f09",
+                       "trap":  false,
+                       "size":  31766016,
+                       "seconds":  {
+                                       "imgscan":  1.47,
+                                       "trivy":  1.58,
+                                       "grype":  3.48
+                                   },
+                       "exit_codes":  [
+                                          0,
+                                          0,
+                                          0
+                                      ]
+                   },
+                   {
+                       "image":  "python:3.9-slim",
+                       "slug":  "python-3.9-slim",
+                       "digest":  "python@sha256:2d97f6910b16bd338d3060f261f53f144965f755599aab1acda1e13cf1731b1b",
+                       "trap":  false,
+                       "size":  47202304,
+                       "seconds":  {
+                                       "imgscan":  1.68,
+                                       "trivy":  1.56,
+                                       "grype":  3.92
+                                   },
+                       "exit_codes":  [
+                                          0,
+                                          0,
+                                          0
+                                      ]
+                   },
+                   {
+                       "image":  "python:3.14-slim",
+                       "slug":  "python-3.14-slim",
+                       "digest":  "python@sha256:f184ac0582d6fbb935f7398493e0e2dc0a378afb0ee0ce9fe9cf42529e419f76",
+                       "trap":  false,
+                       "size":  46041600,
+                       "seconds":  {
+                                       "imgscan":  1.62,
+                                       "trivy":  3.14,
+                                       "grype":  3.94
+                                   },
+                       "exit_codes":  [
+                                          0,
+                                          0,
+                                          0
+                                      ]
+                   },
+                   {
+                       "image":  "python:3.12-alpine",
+                       "slug":  "python-3.12-alpine",
+                       "digest":  "python@sha256:3ed2b2d6f92e4b4fce1ae0ea0e6759f05799626387ec288962e947565ab7d3dc",
+                       "trap":  false,
+                       "size":  18787840,
+                       "seconds":  {
+                                       "imgscan":  1.06,
+                                       "trivy":  1.23,
+                                       "grype":  3.15
+                                   },
+                       "exit_codes":  [
+                                          0,
+                                          0,
+                                          0
+                                      ]
+                   },
+                   {
+                       "image":  "node:18-alpine",
+                       "slug":  "node-18-alpine",
+                       "digest":  "node@sha256:8d6421d663b4c28fd3ebc498332f249011d118945588d0a35cb9bc4b8ca09d9e",
+                       "trap":  false,
+                       "size":  45344256,
+                       "seconds":  {
+                                       "imgscan":  2.26,
+                                       "trivy":  2.81,
+                                       "grype":  5.76
+                                   },
+                       "exit_codes":  [
+                                          0,
+                                          0,
+                                          0
+                                      ]
+                   },
+                   {
+                       "image":  "node:22-slim",
+                       "slug":  "node-22-slim",
+                       "digest":  "node@sha256:c88745c2d38bc82ba20d2bdfdb18423b1d2b8968dbcfc6dbae140044ed14b31e",
+                       "trap":  false,
+                       "size":  82695168,
+                       "seconds":  {
+                                       "imgscan":  2.38,
+                                       "trivy":  3.93,
+                                       "grype":  6.84
+                                   },
+                       "exit_codes":  [
+                                          0,
+                                          0,
+                                          0
+                                      ]
+                   },
+                   {
+                       "image":  "nginx:1.24",
+                       "slug":  "nginx-1.24",
+                       "digest":  "nginx@sha256:f6daac2445b0ce70e64d77442ccf62839f3f1b4c24bf6746a857eff014e798c8",
+                       "trap":  false,
+                       "size":  60172288,
+                       "seconds":  {
+                                       "imgscan":  1.6,
+                                       "trivy":  7.75,
+                                       "grype":  4.32
+                                   },
+                       "exit_codes":  [
+                                          0,
+                                          0,
+                                          0
+                                      ]
+                   },
+                   {
+                       "image":  "nginx:alpine",
+                       "slug":  "nginx-alpine",
+                       "digest":  "nginx@sha256:25a0ee122bb000ec1286aa01f6dd34c8e01fb1a2c730e723398c513093cdc2c8",
+                       "trap":  false,
+                       "size":  29727232,
+                       "seconds":  {
+                                       "imgscan":  1.17,
+                                       "trivy":  1.86,
+                                       "grype":  4.03
+                                   },
+                       "exit_codes":  [
+                                          0,
+                                          0,
+                                          0
+                                      ]
+                   },
+                   {
+                       "image":  "redis:7.0",
+                       "slug":  "redis-7.0",
+                       "digest":  "redis@sha256:352c1fdadc91926edda08f45aeb3f27f37194c2f14101229c0523a11195c96e3",
+                       "trap":  false,
+                       "size":  44549632,
+                       "seconds":  {
+                                       "imgscan":  1.59,
+                                       "trivy":  1.91,
+                                       "grype":  3.58
+                                   },
+                       "exit_codes":  [
+                                          0,
+                                          0,
+                                          0
+                                      ]
+                   },
+                   {
+                       "image":  "postgres:15-alpine",
+                       "slug":  "postgres-15-alpine",
+                       "digest":  "postgres@sha256:9b8a3e9df409af98166c2faa940273f65a7a09fe4d5639c12027106aaaf3f8c1",
+                       "trap":  false,
+                       "size":  118868992,
+                       "seconds":  {
+                                       "imgscan":  2.44,
+                                       "trivy":  4.57,
+                                       "grype":  8.17
+                                   },
+                       "exit_codes":  [
+                                          0,
+                                          0,
+                                          0
+                                      ]
+                   },
+                   {
+                       "image":  "httpd:2.4",
+                       "slug":  "httpd-2.4",
+                       "digest":  "httpd@sha256:b331fa0fc25d9362650f51e6476c6438c3d6964692341e29c1fb5e519c1ad376",
+                       "trap":  false,
+                       "size":  47797248,
+                       "seconds":  {
+                                       "imgscan":  1.47,
+                                       "trivy":  2.51,
+                                       "grype":  3.98
+                                   },
+                       "exit_codes":  [
+                                          0,
+                                          0,
+                                          0
+                                      ]
+                   },
+                   {
+                       "image":  "memcached:1.6",
+                       "slug":  "memcached-1.6",
+                       "digest":  "memcached@sha256:fce598f726146a40c2861443dc3d2f712a8299a6974bf9e0a35e17e31f5ae07d",
+                       "trap":  false,
+                       "size":  34494976,
+                       "seconds":  {
+                                       "imgscan":  1.24,
+                                       "trivy":  1.35,
+                                       "grype":  3.33
+                                   },
+                       "exit_codes":  [
+                                          0,
+                                          0,
+                                          0
+                                      ]
+                   },
+                   {
+                       "image":  "haproxy:2.8",
+                       "slug":  "haproxy-2.8",
+                       "digest":  "haproxy@sha256:ed00bd03b843df532fd6d7664d81890d6d61e57c7b0b54832e929584755961cf",
+                       "trap":  false,
+                       "size":  42128384,
+                       "seconds":  {
+                                       "imgscan":  1.36,
+                                       "trivy":  2.15,
+                                       "grype":  3.49
+                                   },
+                       "exit_codes":  [
+                                          0,
+                                          0,
+                                          0
+                                      ]
+                   },
+                   {
+                       "image":  "golang:1.22-alpine",
+                       "slug":  "golang-1.22-alpine",
+                       "digest":  "golang@sha256:1699c10032ca2582ec89a24a1312d986a3f094aed3d5c1147b19880afe40e052",
+                       "trap":  false,
+                       "size":  73572352,
+                       "seconds":  {
+                                       "imgscan":  2.54,
+                                       "trivy":  2.38,
+                                       "grype":  6.2
+                                   },
+                       "exit_codes":  [
+                                          0,
+                                          0,
+                                          0
+                                      ]
+                   },
+                   {
+                       "image":  "imgscan-trap:1.0",
+                       "slug":  "imgscan-trap-1.0",
+                       "digest":  "",
+                       "trap":  true,
+                       "size":  65036288,
+                       "seconds":  {
+                                       "imgscan":  2.24,
+                                       "trivy":  2.88,
+                                       "grype":  4.31
+                                   },
+                       "exit_codes":  [
+                                          0,
+                                          0,
+                                          0
+                                      ]
+                   }
+               ]
+}

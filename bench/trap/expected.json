@@ -1,0 +1,17 @@
+{
+ "vulnerable_packages": [
+  {"kind": "python", "name": "requests", "version": "2.19.1"},
+  {"kind": "python", "name": "urllib3", "version": "1.23"},
+  {"kind": "npm", "name": "lodash", "version": "4.17.15"}
+ ],
+ "secrets": [
+  {"family": "github", "path": "/app/.env", "visible": true},
+  {"family": "stripe", "path": "/app/.env", "visible": true},
+  {"family": "private-key", "path": "/app/deploy/id_rsa", "visible": true},
+  {"family": "docker-auth", "path": "/root/.docker/config.json", "visible": true},
+  {"family": "aws-key-id", "path": "/root/.aws/credentials", "visible": false},
+  {"family": "aws-secret", "path": "/root/.aws/credentials", "visible": false},
+  {"family": "slack", "path": "/app/old.env", "visible": false}
+ ],
+ "checks": ["IS001", "IS002", "IS003", "IS006", "IS007", "IS008", "IS009", "IS010", "IS011"]
+}

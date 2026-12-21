@@ -1,0 +1,14 @@
+# Downloaded databases, saved images and results stay on your machine
+/data/
+/results*/
+/demo-out/
+
+__pycache__/
+*.egg-info/
+.venv/
+.coverage
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+build/
+dist/

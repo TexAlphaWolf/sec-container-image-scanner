@@ -1,0 +1,3302 @@
+{
+ "kind": "measure",
+ "version": "1.0.0",
+ "tools": {
+  "imgscan": "1.0.0",
+  "trivy": "0.77.0",
+  "grype": "0.124.0"
+ },
+ "databases": {
+  "osv": "export of 2026-12-20T15:15:39Z",
+  "trivy": "updated 2026-12-20T19:07:01.685488516Z",
+  "grype": "built 2026-12-20T06:18:31Z"
+ },
+ "date": "2026-12-21",
+ "machine": "12th Gen Intel(R) Core(TM) i7-12700H, 32 GB RAM, Docker Desktop",
+ "images": [
+  {
+   "image": "alpine:3.18",
+   "slug": "alpine-3.18",
+   "digest": "alpine@sha256:de0eb0b3f2a47ba1eb89389859a9bd88b28e82f5826b6969ad604979713c2d4f",
+   "trap": false,
+   "os": "Alpine Linux v3.18",
+   "size": 3521024,
+   "layers": 1,
+   "seconds": {
+    "imgscan": 0.6,
+    "trivy": 0.63,
+    "grype": 2.24
+   },
+   "imgscan_seconds": {
+    "read": 0.076,
+    "match": 0.01,
+    "total": 0.085
+   },
+   "summary": {
+    "packages": 15,
+    "packages_by_kind": {
+     "apk": 15
+    },
+    "vulnerabilities": 0,
+    "vulnerable_packages": 0,
+    "by_severity": {
+     "CRITICAL": 0,
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0,
+     "UNKNOWN": 0
+    },
+    "fixable": 0,
+    "invalid_versions": 0,
+    "os_advisories": true,
+    "secrets": 0,
+    "secrets_hidden": 0,
+    "checks": [
+     "IS001",
+     "IS007"
+    ],
+    "scanned_files": 89,
+    "skipped_test_files": 0,
+    "scanned_bytes": 3077338
+   },
+   "compare": {
+    "vulnerabilities": {
+     "imgscan": 0,
+     "trivy": 0,
+     "grype": 15,
+     "imgscan&trivy": 0,
+     "only_imgscan_vs_trivy": [],
+     "only_trivy": [],
+     "only_trivy_count": 0,
+     "only_imgscan_vs_trivy_count": 0,
+     "by_kind_vs_trivy": {
+      "deb": [
+       0,
+       0,
+       0
+      ],
+      "apk": [
+       0,
+       0,
+       0
+      ],
+      "python": [
+       0,
+       0,
+       0
+      ],
+      "npm": [
+       0,
+       0,
+       0
+      ]
+     },
+     "imgscan&grype": 0,
+     "only_imgscan_vs_grype": [],
+     "only_grype": [
+      "apk busybox CVE-2024-58251",
+      "apk busybox CVE-2025-46394",
+      "apk busybox CVE-2025-60876",
+      "apk busybox-binsh CVE-2024-58251",
+      "apk busybox-binsh CVE-2025-46394",
+      "apk busybox-binsh CVE-2025-60876",
+      "apk musl CVE-2026-40200",
+      "apk musl CVE-2026-6042"
+     ],
+     "only_grype_count": 15,
+     "only_imgscan_vs_grype_count": 0,
+     "by_kind_vs_grype": {
+      "deb": [
+       0,
+       0,
+       0
+      ],
+      "apk": [
+       0,
+       15,
+       0
+      ],
+      "python": [
+       0,
+       0,
+       0
+      ],
+      "npm": [
+       0,
+       0,
+       0
+      ]
+     },
+     "all_three": 0,
+     "trivy&grype": 0
+    },
+    "packages": {
+     "imgscan": 15,
+     "trivy": 15,
+     "same_name_and_version": 15,
+     "same_name": 15,
+     "only_imgscan": [],
+     "only_imgscan_count": 0,
+     "only_trivy": [],
+     "only_trivy_count": 0,
+     "version_differs": []
+    },
+    "out_of_scope": {
+     "imgscan": {},
+     "trivy": {},
+     "grype": {}
+    },
+    "secrets": {
+     "imgscan": 0,
+     "trivy": 0,
+     "grype": null
+    }
+   }
+  },
+  {
+   "image": "alpine:3",
+   "slug": "alpine-3",
+   "digest": "alpine@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e",
+   "trap": false,
+   "os": "Alpine Linux v3.25",
+   "size": 3991552,
+   "layers": 1,
+   "seconds": {
+    "imgscan": 0.61,
+    "trivy": 0.55,
+    "grype": 2.27
+   },
+   "imgscan_seconds": {
+    "read": 0.077,
+    "match": 0.015,
+    "total": 0.093
+   },
+   "summary": {
+    "packages": 16,
+    "packages_by_kind": {
+     "apk": 16
+    },
+    "vulnerabilities": 12,
+    "vulnerable_packages": 3,
+    "by_severity": {
+     "CRITICAL": 0,
+     "HIGH": 3,
+     "MEDIUM": 6,
+     "LOW": 3,
+     "UNKNOWN": 0
+    },
+    "fixable": 12,
+    "invalid_versions": 0,
+    "os_advisories": true,
+    "secrets": 0,
+    "secrets_hidden": 0,
+    "checks": [
+     "IS001",
+     "IS007"
+    ],
+    "scanned_files": 83,
+    "skipped_test_files": 0,
+    "scanned_bytes": 3461575
+   },
+   "compare": {
+    "vulnerabilities": {
+     "imgscan": 12,
+     "trivy": 12,
+     "grype": 12,
+     "imgscan&trivy": 12,
+     "only_imgscan_vs_trivy": [],
+     "only_trivy": [],
+     "only_trivy_count": 0,
+     "only_imgscan_vs_trivy_count": 0,
+     "by_kind_vs_trivy": {
+      "deb": [
+       0,
+       0,
+       0
+      ],
+      "apk": [
+       12,
+       12,
+       12
+      ],
+      "python": [
+       0,
+       0,
+       0
+      ],
+      "npm": [
+       0,
+       0,
+       0
+      ]
+     },
+     "imgscan&grype": 12,
+     "only_imgscan_vs_grype": [],
+     "only_grype": [],
+     "only_grype_count": 0,
+     "only_imgscan_vs_grype_count": 0,
+     "by_kind_vs_grype": {
+      "deb": [
+       0,
+       0,
+       0
+      ],
+      "apk": [
+       12,
+       12,
+       12
+      ],
+      "python": [
+       0,
+       0,
+       0
+      ],
+      "npm": [
+       0,
+       0,
+       0
+      ]
+     },
+     "all_three": 12,
+     "trivy&grype": 12
+    },
+    "packages": {
+     "imgscan": 16,
+     "trivy": 16,
+     "same_name_and_version": 16,
+     "same_name": 16,
+     "only_imgscan": [],
+     "only_imgscan_count": 0,
+     "only_trivy": [],
+     "only_trivy_count": 0,
+     "version_differs": []
+    },
+    "out_of_scope": {
+     "imgscan": {},
+     "trivy": {},
+     "grype": {}
+    },
+    "secrets": {
+     "imgscan": 0,
+     "trivy": 0,
+     "grype": null
+    }
+   }
+  },
+  {
+   "image": "debian:11-slim",
+   "slug": "debian-11-slim",
+   "digest": "debian@sha256:e5b6442dd2e9684cf5e87d8338b5968f3b348636fc0be6d7850a381e3731a2bd",
+   "trap": false,
+   "os": "Debian GNU/Linux 11 (bullseye)",
+   "size": 32944128,
+   "layers": 1,
+   "seconds": {
+    "imgscan": 1.26,
+    "trivy": 1.97,
+    "grype": 3.55
+   },
+   "imgscan_seconds": {
+    "read": 0.666,
+    "match": 0.012,
+    "total": 0.679
+   },
+   "summary": {
+    "packages": 96,
+    "packages_by_kind": {
+     "deb": 96
+    },
+    "vulnerabilities": 0,
+    "vulnerable_packages": 0,
+    "by_severity": {
+     "CRITICAL": 0,
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0,
+     "UNKNOWN": 0
+    },
+    "fixable": 0,
+    "invalid_versions": 0,
+    "os_advisories": true,
+    "secrets": 0,
+    "secrets_hidden": 0,
+    "checks": [
+     "IS001",
+     "IS007",
+     "IS008"
+    ],
+    "scanned_files": 3736,
+    "skipped_test_files": 0,
+    "scanned_bytes": 56110269
+   },
+   "compare": {
+    "vulnerabilities": {
+     "imgscan": 0,
+     "trivy": 471,
+     "grype": 211,
+     "imgscan&trivy": 0,
+     "only_imgscan_vs_trivy": [],
+     "only_trivy": [
+      "deb apt CVE-2011-3374",
+      "deb apt CVE-2026-109518",
+      "deb bash CVE-2022-3715",
+      "deb bash TEMP-0841856-B18BAF",
+      "deb bsdutils CVE-2022-0563",
+      "deb bsdutils CVE-2025-14104",
+      "deb bsdutils CVE-2026-13595",
+      "deb bsdutils CVE-2026-27456"
+     ],
+     "only_trivy_count": 471,
+     "only_imgscan_vs_trivy_count": 0,
+     "by_kind_vs_trivy": {
+      "deb": [
+       0,
+       471,
+       0
+      ],
+      "apk": [
+       0,
+       0,
+       0
+      ],
+      "python": [
+       0,
+       0,
+       0
+      ],
+      "npm": [
+       0,
+       0,
+       0
+      ]
+     },
+     "imgscan&grype": 0,
+     "only_imgscan_vs_grype": [],
+     "only_grype": [
+      "deb apt CVE-2011-3374",
+      "deb bash CVE-2022-3715",
+      "deb bsdutils CVE-2022-0563",
+      "deb bsdutils CVE-2025-14104",
+      "deb bsdutils CVE-2026-13595",
+      "deb bsdutils CVE-2026-27456",
+      "deb bsdutils CVE-2026-3184",
+      "deb bsdutils CVE-2026-53613"
+     ],
+     "only_grype_count": 211,
+     "only_imgscan_vs_grype_count": 0,
+     "by_kind_vs_grype": {
+      "deb": [
+       0,
+       211,
+       0
+      ],
+      "apk": [
+       0,
+       0,
+       0
+      ],
+      "python": [
+       0,
+       0,
+       0
+      ],
+      "npm": [
+       0,
+       0,
+       0
+      ]
+     },
+     "all_three": 0,
+     "trivy&grype": 208
+    },
+    "packages": {
+     "imgscan": 96,
+     "trivy": 96,
+     "same_name_and_version": 96,
+     "same_name": 96,
+     "only_imgscan": [],
+     "only_imgscan_count": 0,
+     "only_trivy": [],
+     "only_trivy_count": 0,
+     "version_differs": []
+    },
+    "out_of_scope": {
+     "imgscan": {},
+     "trivy": {},
+     "grype": {}
+    },
+    "secrets": {
+     "imgscan": 0,
+     "trivy": 0,
+     "grype": null
+    }
+   }
+  },
+  {
+   "image": "debian:12-slim",
+   "slug": "debian-12-slim",
+   "digest": "debian@sha256:8fc23199a66929a35c183c2592c022cd5a99f07fd512fc0e1b9cee4b7329fe2c",
+   "trap": false,
+   "os": "Debian GNU/Linux 12 (bookworm)",
+   "size": 30642176,
+   "layers": 1,
+   "seconds": {
+    "imgscan": 1.12,
+    "trivy": 1.22,
+    "grype": 3.01
+   },
+   "imgscan_seconds": {
+    "read": 0.586,
+    "match": 0.058,
+    "total": 0.645
+   },
+   "summary": {
+    "packages": 88,
+    "packages_by_kind": {
+     "deb": 88
+    },
+    "vulnerabilities": 202,
+    "vulnerable_packages": 42,
+    "by_severity": {
+     "CRITICAL": 7,
+     "HIGH": 42,
+     "MEDIUM": 108,
+     "LOW": 23,
+     "UNKNOWN": 22
+    },
+    "fixable": 0,
+    "invalid_versions": 0,
+    "os_advisories": true,
+    "secrets": 0,
+    "secrets_hidden": 0,
+    "checks": [
+     "IS001",
+     "IS007",
+     "IS008"
+    ],
+    "scanned_files": 3253,
+    "skipped_test_files": 0,
+    "scanned_bytes": 55169285
+   },
+   "compare": {
+    "vulnerabilities": {
+     "imgscan": 202,
+     "trivy": 213,
+     "grype": 197,
+     "imgscan&trivy": 198,
+     "only_imgscan_vs_trivy": [
+      "deb libpam-modules CVE-2025-8941",
+      "deb libpam-modules-bin CVE-2025-8941",
+      "deb libpam-runtime CVE-2025-8941",
+      "deb libpam0g CVE-2025-8941"
+     ],
+     "only_trivy": [
+      "deb bash TEMP-0841856-B18BAF",
+      "deb liblzma5 TEMP-0000000-071C74",
+      "deb liblzma5 TEMP-0000000-6EAC3E",
+      "deb liblzma5 TEMP-0000000-BA0480",
+      "deb libseccomp2 TEMP-0000000-402D17",
+      "deb libseccomp2 TEMP-0000000-414660",
+      "deb libseccomp2 TEMP-0000000-43231F",
+      "deb libseccomp2 TEMP-0000000-AE2C66"
+     ],
+     "only_trivy_count": 15,
+     "only_imgscan_vs_trivy_count": 4,
+     "by_kind_vs_trivy": {
+      "deb": [
+       202,
+       213,
+       198
+      ],
+      "apk": [
+       0,
+       0,
+       0
+      ],
+      "python": [
+       0,
+       0,
+       0
+      ],
+      "npm": [
+       0,
+       0,
+       0
+      ]
+     },
+     "imgscan&grype": 197,
+     "only_imgscan_vs_grype": [
+      "deb libpam-modules CVE-2025-8941",
+      "deb libpam-modules-bin CVE-2025-8941",
+      "deb libpam-runtime CVE-2025-8941",
+      "deb libpam0g CVE-2025-8941",
+      "deb zlib1g CVE-2023-45853"
+     ],
+     "only_grype": [],
+     "only_grype_count": 0,
+     "only_imgscan_vs_grype_count": 5,
+     "by_kind_vs_grype": {
+      "deb": [
+       202,
+       197,
+       197
+      ],
+      "apk": [
+       0,
+       0,
+       0
+      ],
+      "python": [
+       0,
+       0,
+       0
+      ],
+      "npm": [
+       0,
+       0,
+       0
+      ]
+     },
+     "all_three": 197,
+     "trivy&grype": 197
+    },
+    "packages": {
+     "imgscan": 88,
+     "trivy": 88,
+     "same_name_and_version": 88,
+     "same_name": 88,
+     "only_imgscan": [],
+     "only_imgscan_count": 0,
+     "only_trivy": [],
+     "only_trivy_count": 0,
+     "version_differs": []
+    },
+    "out_of_scope": {
+     "imgscan": {},
+     "trivy": {},
+     "grype": {}
+    },
+    "secrets": {
+     "imgscan": 0,
+     "trivy": 0,
+     "grype": null
+    }
+   }
+  },
+  {
+   "image": "debian:13-slim",
+   "slug": "debian-13-slim",
+   "digest": "debian@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979",
+   "trap": false,
+   "os": "Debian GNU/Linux 13 (trixie)",
+   "size": 31944704,
+   "layers": 1,
+   "seconds": {
+    "imgscan": 1.12,
+    "trivy": 1.61,
+    "grype": 3.17
+   },
+   "imgscan_seconds": {
+    "read": 0.578,
+    "match": 0.06,
+    "total": 0.639
+   },
+   "summary": {
+    "packages": 78,
+    "packages_by_kind": {
+     "deb": 78
+    },
+    "vulnerabilities": 187,
+    "vulnerable_packages": 39,
+    "by_severity": {
+     "CRITICAL": 4,
+     "HIGH": 58,
+     "MEDIUM": 70,
+     "LOW": 13,
+     "UNKNOWN": 42
+    },
+    "fixable": 0,
+    "invalid_versions": 0,
+    "os_advisories": true,
+    "secrets": 0,
+    "secrets_hidden": 0,
+    "checks": [
+     "IS001",
+     "IS007",
+     "IS008",
+     "IS010"
+    ],
+    "scanned_files": 2670,
+    "skipped_test_files": 0,
+    "scanned_bytes": 52721745
+   },
+   "compare": {
+    "vulnerabilities": {
+     "imgscan": 187,
+     "trivy": 198,
+     "grype": 183,
+     "imgscan&trivy": 183,
+     "only_imgscan_vs_trivy": [
+      "deb libpam-modules CVE-2025-8941",
+      "deb libpam-modules-bin CVE-2025-8941",
+      "deb libpam-runtime CVE-2025-8941",
+      "deb libpam0g CVE-2025-8941"
+     ],
+     "only_trivy": [
+      "deb bash TEMP-0841856-B18BAF",
+      "deb liblzma5 TEMP-0000000-071C74",
+      "deb liblzma5 TEMP-0000000-6EAC3E",
+      "deb liblzma5 TEMP-0000000-BA0480",
+      "deb libseccomp2 TEMP-0000000-402D17",
+      "deb libseccomp2 TEMP-0000000-414660",
+      "deb libseccomp2 TEMP-0000000-43231F",
+      "deb libseccomp2 TEMP-0000000-AE2C66"
+     ],
+     "only_trivy_count": 15,
+     "only_imgscan_vs_trivy_count": 4,
+     "by_kind_vs_trivy": {
+      "deb": [
+       187,
+       198,
+       183
+      ],
+      "apk": [
+       0,
+       0,
+       0
+      ],
+      "python": [
+       0,
+       0,
+       0
+      ],
+      "npm": [
+       0,
+       0,
+       0
+      ]
+     },
+     "imgscan&grype": 183,
+     "only_imgscan_vs_grype": [
+      "deb libpam-modules CVE-2025-8941",
+      "deb libpam-modules-bin CVE-2025-8941",
+      "deb libpam-runtime CVE-2025-8941",
+      "deb libpam0g CVE-2025-8941"
+     ],
+     "only_grype": [],
+     "only_grype_count": 0,
+     "only_imgscan_vs_grype_count": 4,
+     "by_kind_vs_grype": {
+      "deb": [
+       187,
+       183,
+       183
+      ],
+      "apk": [
+       0,
+       0,
+       0
+      ],
+      "python": [
+       0,
+       0,
+       0
+      ],
+      "npm": [
+       0,
+       0,
+       0
+      ]
+     },
+     "all_three": 183,
+     "trivy&grype": 183
+    },
+    "packages": {
+     "imgscan": 78,
+     "trivy": 78,
+     "same_name_and_version": 78,
+     "same_name": 78,
+     "only_imgscan": [],
+     "only_imgscan_count": 0,
+     "only_trivy": [],
+     "only_trivy_count": 0,
+     "version_differs": []
+    },
+    "out_of_scope": {
+     "imgscan": {},
+     "trivy": {},
+     "grype": {}
+    },
+    "secrets": {
+     "imgscan": 0,
+     "trivy": 0,
+     "grype": null
+    }
+   }
+  },
+  {
+   "image": "ubuntu:22.04",
+   "slug": "ubuntu-22.04",
+   "digest": "ubuntu@sha256:f8094bc50f643efc04935a4bc01e4050c7e117cfaefc6653c8215aa876f7762f",
+   "trap": false,
+   "os": "Ubuntu 22.04.5 LTS",
+   "size": 31892992,
+   "layers": 1,
+   "seconds": {
+    "imgscan": 1.54,
+    "trivy": 1.27,
+    "grype": 3.08
+   },
+   "imgscan_seconds": {
+    "read": 0.55,
+    "match": 0.515,
+    "total": 1.066
+   },
+   "summary": {
+    "packages": 101,
+    "packages_by_kind": {
+     "deb": 101
+    },
+    "vulnerabilities": 113,
+    "vulnerable_packages": 30,
+    "by_severity": {
+     "CRITICAL": 2,
+     "HIGH": 29,
+     "MEDIUM": 60,
+     "LOW": 15,
+     "UNKNOWN": 7
+    },
+    "fixable": 13,
+    "invalid_versions": 0,
+    "os_advisories": true,
+    "secrets": 0,
+    "secrets_hidden": 0,
+    "checks": [
+     "IS001",
+     "IS007",
+     "IS008"
+    ],
+    "scanned_files": 2615,
+    "skipped_test_files": 0,
+    "scanned_bytes": 52899322
+   },
+   "compare": {
+    "vulnerabilities": {
+     "imgscan": 113,
+     "trivy": 74,
+     "grype": 111,
+     "imgscan&trivy": 74,
+     "only_imgscan_vs_trivy": [
+      "deb coreutils CVE-2016-2781",
+      "deb gcc-12-base CVE-2026-114690",
+      "deb gcc-12-base CVE-2026-114691",
+      "deb gcc-12-base CVE-2026-115455",
+      "deb gcc-12-base CVE-2026-115456",
+      "deb gcc-12-base CVE-2026-125709",
+      "deb gpgv CVE-2022-3219",
+      "deb libacl1 CVE-2026-54369"
+     ],
+     "only_trivy": [],
+     "only_trivy_count": 0,
+     "only_imgscan_vs_trivy_count": 39,
+     "by_kind_vs_trivy": {
+      "deb": [
+       113,
+       74,
+       74
+      ],
+      "apk": [
+       0,
+       0,
+       0
+      ],
+      "python": [
+       0,
+       0,
+       0
+      ],
+      "npm": [
+       0,
+       0,
+       0
+      ]
+     },
+     "imgscan&grype": 107,
+     "only_imgscan_vs_grype": [
+      "deb libgnutls30 CVE-2026-95209",
+      "deb perl-base CVE-2017-20230",
+      "deb perl-base CVE-2025-15649",
+      "deb perl-base CVE-2025-40909",
+      "deb perl-base CVE-2026-15534",
+      "deb perl-base CVE-2026-40558"
+     ],
+     "only_grype": [
+      "deb libgssapi-krb5-2 CVE-2025-57736",
+      "deb libk5crypto3 CVE-2025-57736",
+      "deb libkrb5-3 CVE-2025-57736",
+      "deb libkrb5support0 CVE-2025-57736"
+     ],
+     "only_grype_count": 4,
+     "only_imgscan_vs_grype_count": 6,
+     "by_kind_vs_grype": {
+      "deb": [
+       113,
+       111,
+       107
+      ],
+      "apk": [
+       0,
+       0,
+       0
+      ],
+      "python": [
+       0,
+       0,
+       0
+      ],
+      "npm": [
+       0,
+       0,
+       0
+      ]
+     },
+     "all_three": 73,
+     "trivy&grype": 73
+    },
+    "packages": {
+     "imgscan": 101,
+     "trivy": 101,
+     "same_name_and_version": 101,
+     "same_name": 101,
+     "only_imgscan": [],
+     "only_imgscan_count": 0,
+     "only_trivy": [],
+     "only_trivy_count": 0,
+     "version_differs": []
+    },
+    "out_of_scope": {
+     "imgscan": {},
+     "trivy": {},
+     "grype": {}
+    },
+    "secrets": {
+     "imgscan": 0,
+     "trivy": 0,
+     "grype": null
+    }
+   }
+  },
+  {
+   "image": "ubuntu:24.04",
+   "slug": "ubuntu-24.04",
+   "digest": "ubuntu@sha256:541f4bc68ba6724c7bbf055e3f8e9fd1be134f690a5521a22e7904249ed82f09",
+   "trap": false,
+   "os": "Ubuntu 24.04.5 LTS",
+   "size": 31766016,
+   "layers": 1,
+   "seconds": {
+    "imgscan": 1.47,
+    "trivy": 1.58,
+    "grype": 3.48
+   },
+   "imgscan_seconds": {
+    "read": 0.594,
+    "match": 0.412,
+    "total": 1.007
+   },
+   "summary": {
+    "packages": 92,
+    "packages_by_kind": {
+     "deb": 92
+    },
+    "vulnerabilities": 75,
+    "vulnerable_packages": 28,
+    "by_severity": {
+     "CRITICAL": 2,
+     "HIGH": 17,
+     "MEDIUM": 36,
+     "LOW": 15,
+     "UNKNOWN": 5
+    },
+    "fixable": 15,
+    "invalid_versions": 0,
+    "os_advisories": true,
+    "secrets": 0,
+    "secrets_hidden": 0,
+    "checks": [
+     "IS001",
+     "IS007",
+     "IS008"
+    ],
+    "scanned_files": 2574,
+    "skipped_test_files": 0,
+    "scanned_bytes": 51000694
+   },
+   "compare": {
+    "vulnerabilities": {
+     "imgscan": 75,
+     "trivy": 51,
+     "grype": 69,
+     "imgscan&trivy": 51,
+     "only_imgscan_vs_trivy": [
+      "deb bsdutils CVE-2026-78410",
+      "deb coreutils CVE-2016-2781",
+      "deb gpgv CVE-2022-3219",
+      "deb libacl1 CVE-2026-54369",
+      "deb libacl1 CVE-2026-54370",
+      "deb libblkid1 CVE-2026-78410",
+      "deb libc-bin CVE-2016-20013",
+      "deb libc-bin CVE-2026-148716"
+     ],
+     "only_trivy": [],
+     "only_trivy_count": 0,
+     "only_imgscan_vs_trivy_count": 24,
+     "by_kind_vs_trivy": {
+      "deb": [
+       75,
+       51,
+       51
+      ],
+      "apk": [
+       0,
+       0,
+       0
+      ],
+      "python": [
+       0,
+       0,
+       0
+      ],
+      "npm": [
+       0,
+       0,
+       0
+      ]
+     },
+     "imgscan&grype": 69,
+     "only_imgscan_vs_grype": [
+      "deb libgnutls30t64 CVE-2026-95209",
+      "deb perl-base CVE-2017-20230",
+      "deb perl-base CVE-2025-15649",
+      "deb perl-base CVE-2025-40909",
+      "deb perl-base CVE-2026-15534",
+      "deb perl-base CVE-2026-40558"
+     ],
+     "only_grype": [],
+     "only_grype_count": 0,
+     "only_imgscan_vs_grype_count": 6,
+     "by_kind_vs_grype": {
+      "deb": [
+       75,
+       69,
+       69
+      ],
+      "apk": [
+       0,
+       0,
+       0
+      ],
+      "python": [
+       0,
+       0,
+       0
+      ],
+      "npm": [
+       0,
+       0,
+       0
+      ]
+     },
+     "all_three": 50,
+     "trivy&grype": 50
+    },
+    "packages": {
+     "imgscan": 92,
+     "trivy": 92,
+     "same_name_and_version": 92,
+     "same_name": 92,
+     "only_imgscan": [],
+     "only_imgscan_count": 0,
+     "only_trivy": [],
+     "only_trivy_count": 0,
+     "version_differs": []
+    },
+    "out_of_scope": {
+     "imgscan": {},
+     "trivy": {},
+     "grype": {}
+    },
+    "secrets": {
+     "imgscan": 0,
+     "trivy": 0,
+     "grype": null
+    }
+   }
+  },
+  {
+   "image": "python:3.9-slim",
+   "slug": "python-3.9-slim",
+   "digest": "python@sha256:2d97f6910b16bd338d3060f261f53f144965f755599aab1acda1e13cf1731b1b",
+   "trap": false,
+   "os": "Debian GNU/Linux 13 (trixie)",
+   "size": 47202304,
+   "layers": 4,
+   "seconds": {
+    "imgscan": 1.68,
+    "trivy": 1.56,
+    "grype": 3.92
+   },
+   "imgscan_seconds": {
+    "read": 1.077,
+    "match": 0.09,
+    "total": 1.169
+   },
+   "summary": {
+    "packages": 129,
+    "packages_by_kind": {
+     "deb": 87,
+     "python": 42
+    },
+    "vulnerabilities": 613,
+    "vulnerable_packages": 60,
+    "by_severity": {
+     "CRITICAL": 24,
+     "HIGH": 256,
+     "MEDIUM": 232,
+     "LOW": 46,
+     "UNKNOWN": 55
+    },
+    "fixable": 422,
+    "invalid_versions": 0,
+    "os_advisories": true,
+    "secrets": 0,
+    "secrets_hidden": 0,
+    "checks": [
+     "IS001",
+     "IS007",
+     "IS008",
+     "IS010"
+    ],
+    "scanned_files": 4879,
+    "skipped_test_files": 2,
+    "scanned_bytes": 86623158
+   },
+   "compare": {
+    "vulnerabilities": {
+     "imgscan": 611,
+     "trivy": 597,
+     "grype": 579,
+     "imgscan&trivy": 581,
+     "only_imgscan_vs_trivy": [
+      "deb libpam-modules CVE-2025-8941",
+      "deb libpam-modules-bin CVE-2025-8941",
+      "deb libpam-runtime CVE-2025-8941",
+      "deb libpam0g CVE-2025-8941",
+      "python certifi CVE-2023-37920",
+      "python certifi CVE-2024-39689",
+      "python certifi CVE-2026-144304",
+      "python idna CVE-2024-3651"
+     ],
+     "only_trivy": [
+      "deb bash TEMP-0841856-B18BAF",
+      "deb liblzma5 TEMP-0000000-071C74",
+      "deb liblzma5 TEMP-0000000-6EAC3E",
+      "deb liblzma5 TEMP-0000000-BA0480",
+      "deb liblzma5 TEMP-1147318-639065",
+      "deb libseccomp2 TEMP-0000000-402D17",
+      "deb libseccomp2 TEMP-0000000-414660",
+      "deb libseccomp2 TEMP-0000000-43231F"
+     ],
+     "only_trivy_count": 16,
+     "only_imgscan_vs_trivy_count": 30,
+     "by_kind_vs_trivy": {
+      "deb": [
+       574,
+       586,
+       570
+      ],
+      "apk": [
+       0,
+       0,
+       0
+      ],
+      "python": [
+       37,
+       11,
+       11
+      ],
+      "npm": [
+       0,
+       0,
+       0
+      ]
+     },
+     "imgscan&grype": 579,
+     "only_imgscan_vs_grype": [
+      "deb ca-certificates DSA-6572-1",
+      "deb liblzma5 DSA-6549-1",
+      "deb libpam-modules CVE-2025-8941",
+      "deb libpam-modules-bin CVE-2025-8941",
+      "deb libpam-runtime CVE-2025-8941",
+      "deb libpam0g CVE-2025-8941",
+      "python certifi CVE-2023-37920",
+      "python certifi CVE-2024-39689"
+     ],
+     "only_grype": [],
+     "only_grype_count": 0,
+     "only_imgscan_vs_grype_count": 32,
+     "by_kind_vs_grype": {
+      "deb": [
+       574,
+       568,
+       568
+      ],
+      "apk": [
+       0,
+       0,
+       0
+      ],
+      "python": [
+       37,
+       11,
+       11
+      ],
+      "npm": [
+       0,
+       0,
+       0
+      ]
+     },
+     "all_three": 579,
+     "trivy&grype": 579
+    },
+    "packages": {
+     "imgscan": 127,
+     "trivy": 105,
+     "same_name_and_version": 105,
+     "same_name": 105,
+     "only_imgscan": [
+      "python cachecontrol 0.12.11",
+      "python certifi 2022.12.7",
+      "python chardet 5.1.0",
+      "python colorama 0.4.6",
+      "python distlib 0.3.6",
+      "python distro 1.8.0",
+      "python idna 3.4",
+      "python msgpack 1.0.4"
+     ],
+     "only_imgscan_count": 18,
+     "only_trivy": [],
+     "only_trivy_count": 0,
+     "version_differs": [
+      "python packaging 21.3,24.2 vs 24.2",
+      "python platformdirs 2.6.2,4.2.2 vs 4.2.2",
+      "python setuptools 44.0.0,79.0.1 vs 79.0.1",
+      "python typing-extensions 4.12.2,4.4.0 vs 4.12.2"
+     ]
+    },
+    "out_of_scope": {
+     "imgscan": {},
+     "trivy": {},
+     "grype": {
+      "binary": 56
+     }
+    },
+    "secrets": {
+     "imgscan": 0,
+     "trivy": 0,
+     "grype": null
+    }
+   }
+  },
+  {
+   "image": "python:3.14-slim",
+   "slug": "python-3.14-slim",
+   "digest": "python@sha256:f184ac0582d6fbb935f7398493e0e2dc0a378afb0ee0ce9fe9cf42529e419f76",
+   "trap": false,
+   "os": "Debian GNU/Linux 13 (trixie)",
+   "size": 46041600,
+   "layers": 4,
+   "seconds": {
+    "imgscan": 1.62,
+    "trivy": 3.14,
+    "grype": 3.94
+   },
+   "imgscan_seconds": {
+    "read": 1.03,
+    "match": 0.094,
+    "total": 1.126
+   },
+   "summary": {
+    "packages": 106,
+    "packages_by_kind": {
+     "deb": 87,
+     "python": 19
+    },
+    "vulnerabilities": 194,
+    "vulnerable_packages": 42,
+    "by_severity": {
+     "CRITICAL": 4,
+     "HIGH": 60,
+     "MEDIUM": 73,
+     "LOW": 14,
+     "UNKNOWN": 43
+    },
+    "fixable": 3,
+    "invalid_versions": 0,
+    "os_advisories": true,
+    "secrets": 0,
+    "secrets_hidden": 0,
+    "checks": [
+     "IS001",
+     "IS007",
+     "IS008",
+     "IS010"
+    ],
+    "scanned_files": 4538,
+    "skipped_test_files": 2,
+    "scanned_bytes": 85424352
+   },
+   "compare": {
+    "vulnerabilities": {
+     "imgscan": 194,
+     "trivy": 205,
+     "grype": 187,
+     "imgscan&trivy": 190,
+     "only_imgscan_vs_trivy": [
+      "deb libpam-modules CVE-2025-8941",
+      "deb libpam-modules-bin CVE-2025-8941",
+      "deb libpam-runtime CVE-2025-8941",
+      "deb libpam0g CVE-2025-8941"
+     ],
+     "only_trivy": [
+      "deb bash TEMP-0841856-B18BAF",
+      "deb liblzma5 TEMP-0000000-071C74",
+      "deb liblzma5 TEMP-0000000-6EAC3E",
+      "deb liblzma5 TEMP-0000000-BA0480",
+      "deb libseccomp2 TEMP-0000000-402D17",
+      "deb libseccomp2 TEMP-0000000-414660",
+      "deb libseccomp2 TEMP-0000000-43231F",
+      "deb libseccomp2 TEMP-0000000-AE2C66"
+     ],
+     "only_trivy_count": 15,
+     "only_imgscan_vs_trivy_count": 4,
+     "by_kind_vs_trivy": {
+      "deb": [
+       191,
+       202,
+       187
+      ],
+      "apk": [
+       0,
+       0,
+       0
+      ],
+      "python": [
+       3,
+       3,
+       3
+      ],
+      "npm": [
+       0,
+       0,
+       0
+      ]
+     },
+     "imgscan&grype": 187,
+     "only_imgscan_vs_grype": [
+      "deb libpam-modules CVE-2025-8941",
+      "deb libpam-modules-bin CVE-2025-8941",
+      "deb libpam-runtime CVE-2025-8941",
+      "deb libpam0g CVE-2025-8941",
+      "python setuptools CVE-2025-47273",
+      "python setuptools CVE-2026-59890",
+      "python setuptools GHSA-xmj3-9gf7-h52w"
+     ],
+     "only_grype": [],
+     "only_grype_count": 0,
+     "only_imgscan_vs_grype_count": 7,
+     "by_kind_vs_grype": {
+      "deb": [
+       191,
+       187,
+       187
+      ],
+      "apk": [
+       0,
+       0,
+       0
+      ],
+      "python": [
+       3,
+       0,
+       0
+      ],
+      "npm": [
+       0,
+       0,
+       0
+      ]
+     },
+     "all_three": 187,
+     "trivy&grype": 187
+    },
+    "packages": {
+     "imgscan": 106,
+     "trivy": 106,
+     "same_name_and_version": 106,
+     "same_name": 106,
+     "only_imgscan": [],
+     "only_imgscan_count": 0,
+     "only_trivy": [],
+     "only_trivy_count": 0,
+     "version_differs": []
+    },
+    "out_of_scope": {
+     "imgscan": {},
+     "trivy": {},
+     "grype": {
+      "binary": 9
+     }
+    },
+    "secrets": {
+     "imgscan": 0,
+     "trivy": 0,
+     "grype": null
+    }
+   }
+  },
+  {
+   "image": "python:3.12-alpine",
+   "slug": "python-3.12-alpine",
+   "digest": "python@sha256:3ed2b2d6f92e4b4fce1ae0ea0e6759f05799626387ec288962e947565ab7d3dc",
+   "trap": false,
+   "os": "Alpine Linux v3.25",
+   "size": 18787840,
+   "layers": 4,
+   "seconds": {
+    "imgscan": 1.06,
+    "trivy": 1.23,
+    "grype": 3.15
+   },
+   "imgscan_seconds": {
+    "read": 0.524,
+    "match": 0.052,
+    "total": 0.577
+   },
+   "summary": {
+    "packages": 57,
+    "packages_by_kind": {
+     "apk": 38,
+     "python": 19
+    },
+    "vulnerabilities": 36,
+    "vulnerable_packages": 12,
+    "by_severity": {
+     "CRITICAL": 1,
+     "HIGH": 12,
+     "MEDIUM": 16,
+     "LOW": 6,
+     "UNKNOWN": 1
+    },
+    "fixable": 36,
+    "invalid_versions": 0,
+    "os_advisories": true,
+    "secrets": 0,
+    "secrets_hidden": 0,
+    "checks": [
+     "IS001",
+     "IS007"
+    ],
+    "scanned_files": 2125,
+    "skipped_test_files": 1,
+    "scanned_bytes": 32090459
+   },
+   "compare": {
+    "vulnerabilities": {
+     "imgscan": 36,
+     "trivy": 20,
+     "grype": 20,
+     "imgscan&trivy": 19,
+     "only_imgscan_vs_trivy": [
+      "python certifi CVE-2026-144304",
+      "python idna CVE-2026-45409",
+      "python msgpack CVE-2026-114613",
+      "python msgpack CVE-2026-57585",
+      "python pygments CVE-2026-4539",
+      "python requests CVE-2024-47081",
+      "python requests CVE-2026-25645",
+      "python setuptools CVE-2025-47273"
+     ],
+     "only_trivy": [
+      "apk krb5-libs CVE-2026-155441"
+     ],
+     "only_trivy_count": 1,
+     "only_imgscan_vs_trivy_count": 17,
+     "by_kind_vs_trivy": {
+      "deb": [
+       0,
+       0,
+       0
+      ],
+      "apk": [
+       13,
+       14,
+       13
+      ],
+      "python": [
+       23,
+       6,
+       6
+      ],
+      "npm": [
+       0,
+       0,
+       0
+      ]
+     },
+     "imgscan&grype": 19,
+     "only_imgscan_vs_grype": [
+      "python certifi CVE-2026-144304",
+      "python idna CVE-2026-45409",
+      "python msgpack CVE-2026-114613",
+      "python msgpack CVE-2026-57585",
+      "python pygments CVE-2026-4539",
+      "python requests CVE-2024-47081",
+      "python requests CVE-2026-25645",
+      "python setuptools CVE-2025-47273"
+     ],
+     "only_grype": [
+      "apk krb5-libs CVE-2026-155441"
+     ],
+     "only_grype_count": 1,
+     "only_imgscan_vs_grype_count": 17,
+     "by_kind_vs_grype": {
+      "deb": [
+       0,
+       0,
+       0
+      ],
+      "apk": [
+       13,
+       14,
+       13
+      ],
+      "python": [
+       23,
+       6,
+       6
+      ],
+      "npm": [
+       0,
+       0,
+       0
+      ]
+     },
+     "all_three": 19,
+     "trivy&grype": 20
+    },
+    "packages": {
+     "imgscan": 57,
+     "trivy": 39,
+     "same_name_and_version": 39,
+     "same_name": 39,
+     "only_imgscan": [
+      "python cachecontrol 0.14.1",
+      "python certifi 2024.8.30",
+      "python distlib 0.3.9",
+      "python distro 1.9.0",
+      "python idna 3.10",
+      "python msgpack 1.1.0",
+      "python packaging 24.2",
+      "python platformdirs 4.3.6"
+     ],
+     "only_imgscan_count": 18,
+     "only_trivy": [],
+     "only_trivy_count": 0,
+     "version_differs": []
+    },
+    "out_of_scope": {
+     "imgscan": {},
+     "trivy": {},
+     "grype": {
+      "binary": 15
+     }
+    },
+    "secrets": {
+     "imgscan": 0,
+     "trivy": 0,
+     "grype": null
+    }
+   }
+  },
+  {
+   "image": "node:18-alpine",
+   "slug": "node-18-alpine",
+   "digest": "node@sha256:8d6421d663b4c28fd3ebc498332f249011d118945588d0a35cb9bc4b8ca09d9e",
+   "trap": false,
+   "os": "Alpine Linux v3.21",
+   "size": 45344256,
+   "layers": 4,
+   "seconds": {
+    "imgscan": 2.26,
+    "trivy": 2.81,
+    "grype": 5.76
+   },
+   "imgscan_seconds": {
+    "read": 1.117,
+    "match": 0.568,
+    "total": 1.687
+   },
+   "summary": {
+    "packages": 220,
+    "packages_by_kind": {
+     "apk": 17,
+     "npm": 203
+    },
+    "vulnerabilities": 160,
+    "vulnerable_packages": 20,
+    "by_severity": {
+     "CRITICAL": 12,
+     "HIGH": 76,
+     "MEDIUM": 46,
+     "LOW": 19,
+     "UNKNOWN": 7
+    },
+    "fixable": 160,
+    "invalid_versions": 0,
+    "os_advisories": true,
+    "secrets": 0,
+    "secrets_hidden": 0,
+    "checks": [
+     "IS001",
+     "IS007"
+    ],
+    "scanned_files": 2423,
+    "skipped_test_files": 26,
+    "scanned_bytes": 20400280
+   },
+   "compare": {
+    "vulnerabilities": {
+     "imgscan": 160,
+     "trivy": 160,
+     "grype": 162,
+     "imgscan&trivy": 160,
+     "only_imgscan_vs_trivy": [],
+     "only_trivy": [],
+     "only_trivy_count": 0,
+     "only_imgscan_vs_trivy_count": 0,
+     "by_kind_vs_trivy": {
+      "deb": [
+       0,
+       0,
+       0
+      ],
+      "apk": [
+       103,
+       103,
+       103
+      ],
+      "python": [
+       0,
+       0,
+       0
+      ],
+      "npm": [
+       57,
+       57,
+       57
+      ]
+     },
+     "imgscan&grype": 159,
+     "only_imgscan_vs_grype": [
+      "apk zlib CVE-2026-22184"
+     ],
+     "only_grype": [
+      "apk busybox CVE-2025-60876",
+      "apk busybox-binsh CVE-2025-60876",
+      "apk ssl_client CVE-2025-60876"
+     ],
+     "only_grype_count": 3,
+     "only_imgscan_vs_grype_count": 1,
+     "by_kind_vs_grype": {
+      "deb": [
+       0,
+       0,
+       0
+      ],
+      "apk": [
+       103,
+       105,
+       102
+      ],
+      "python": [
+       0,
+       0,
+       0
+      ],
+      "npm": [
+       57,
+       57,
+       57
+      ]
+     },
+     "all_three": 159,
+     "trivy&grype": 159
+    },
+    "packages": {
+     "imgscan": 209,
+     "trivy": 210,
+     "same_name_and_version": 209,
+     "same_name": 195,
+     "only_imgscan": [],
+     "only_imgscan_count": 0,
+     "only_trivy": [
+      "npm yarn 1.22.22"
+     ],
+     "only_trivy_count": 1,
+     "version_differs": []
+    },
+    "out_of_scope": {
+     "imgscan": {},
+     "trivy": {},
+     "grype": {
+      "binary": 59
+     }
+    },
+    "secrets": {
+     "imgscan": 0,
+     "trivy": 0,
+     "grype": null
+    }
+   }
+  },
+  {
+   "image": "node:22-slim",
+   "slug": "node-22-slim",
+   "digest": "node@sha256:c88745c2d38bc82ba20d2bdfdb18423b1d2b8968dbcfc6dbae140044ed14b31e",
+   "trap": false,
+   "os": "Debian GNU/Linux 12 (bookworm)",
+   "size": 82695168,
+   "layers": 5,
+   "seconds": {
+    "imgscan": 2.38,
+    "trivy": 3.93,
+    "grype": 6.84
+   },
+   "imgscan_seconds": {
+    "read": 1.613,
+    "match": 0.275,
+    "total": 1.891
+   },
+   "summary": {
+    "packages": 285,
+    "packages_by_kind": {
+     "deb": 88,
+     "npm": 197
+    },
+    "vulnerabilities": 254,
+    "vulnerable_packages": 55,
+    "by_severity": {
+     "CRITICAL": 8,
+     "HIGH": 76,
+     "MEDIUM": 124,
+     "LOW": 24,
+     "UNKNOWN": 22
+    },
+    "fixable": 52,
+    "invalid_versions": 0,
+    "os_advisories": true,
+    "secrets": 0,
+    "secrets_hidden": 0,
+    "checks": [
+     "IS001",
+     "IS007",
+     "IS008"
+    ],
+    "scanned_files": 5768,
+    "skipped_test_files": 27,
+    "scanned_bytes": 76915866
+   },
+   "compare": {
+    "vulnerabilities": {
+     "imgscan": 253,
+     "trivy": 264,
+     "grype": 248,
+     "imgscan&trivy": 249,
+     "only_imgscan_vs_trivy": [
+      "deb libpam-modules CVE-2025-8941",
+      "deb libpam-modules-bin CVE-2025-8941",
+      "deb libpam-runtime CVE-2025-8941",
+      "deb libpam0g CVE-2025-8941"
+     ],
+     "only_trivy": [
+      "deb bash TEMP-0841856-B18BAF",
+      "deb liblzma5 TEMP-0000000-071C74",
+      "deb liblzma5 TEMP-0000000-6EAC3E",
+      "deb liblzma5 TEMP-0000000-BA0480",
+      "deb libseccomp2 TEMP-0000000-402D17",
+      "deb libseccomp2 TEMP-0000000-414660",
+      "deb libseccomp2 TEMP-0000000-43231F",
+      "deb libseccomp2 TEMP-0000000-AE2C66"
+     ],
+     "only_trivy_count": 15,
+     "only_imgscan_vs_trivy_count": 4,
+     "by_kind_vs_trivy": {
+      "deb": [
+       202,
+       213,
+       198
+      ],
+      "apk": [
+       0,
+       0,
+       0
+      ],
+      "python": [
+       0,
+       0,
+       0
+      ],
+      "npm": [
+       51,
+       51,
+       51
+      ]
+     },
+     "imgscan&grype": 248,
+     "only_imgscan_vs_grype": [
+      "deb libpam-modules CVE-2025-8941",
+      "deb libpam-modules-bin CVE-2025-8941",
+      "deb libpam-runtime CVE-2025-8941",
+      "deb libpam0g CVE-2025-8941",
+      "deb zlib1g CVE-2023-45853"
+     ],
+     "only_grype": [],
+     "only_grype_count": 0,
+     "only_imgscan_vs_grype_count": 5,
+     "by_kind_vs_grype": {
+      "deb": [
+       202,
+       197,
+       197
+      ],
+      "apk": [
+       0,
+       0,
+       0
+      ],
+      "python": [
+       0,
+       0,
+       0
+      ],
+      "npm": [
+       51,
+       51,
+       51
+      ]
+     },
+     "all_three": 248,
+     "trivy&grype": 248
+    },
+    "packages": {
+     "imgscan": 274,
+     "trivy": 275,
+     "same_name_and_version": 274,
+     "same_name": 262,
+     "only_imgscan": [],
+     "only_imgscan_count": 0,
+     "only_trivy": [
+      "npm yarn 1.22.22"
+     ],
+     "only_trivy_count": 1,
+     "version_differs": []
+    },
+    "out_of_scope": {
+     "imgscan": {},
+     "trivy": {},
+     "grype": {}
+    },
+    "secrets": {
+     "imgscan": 0,
+     "trivy": 0,
+     "grype": null
+    }
+   }
+  },
+  {
+   "image": "nginx:1.24",
+   "slug": "nginx-1.24",
+   "digest": "nginx@sha256:f6daac2445b0ce70e64d77442ccf62839f3f1b4c24bf6746a857eff014e798c8",
+   "trap": false,
+   "os": "Debian GNU/Linux 11 (bullseye)",
+   "size": 60172288,
+   "layers": 6,
+   "seconds": {
+    "imgscan": 1.6,
+    "trivy": 7.75,
+    "grype": 4.32
+   },
+   "imgscan_seconds": {
+    "read": 1.089,
+    "match": 0.012,
+    "total": 1.104
+   },
+   "summary": {
+    "packages": 142,
+    "packages_by_kind": {
+     "deb": 142
+    },
+    "vulnerabilities": 234,
+    "vulnerable_packages": 42,
+    "by_severity": {
+     "CRITICAL": 0,
+     "HIGH": 0,
+     "MEDIUM": 0,
+     "LOW": 0,
+     "UNKNOWN": 234
+    },
+    "fixable": 234,
+    "invalid_versions": 0,
+    "os_advisories": true,
+    "secrets": 0,
+    "secrets_hidden": 0,
+    "checks": [
+     "IS001",
+     "IS007",
+     "IS008"
+    ],
+    "scanned_files": 4499,
+    "skipped_test_files": 1,
+    "scanned_bytes": 78190987
+   },
+   "compare": {
+    "vulnerabilities": {
+     "imgscan": 234,
+     "trivy": 1052,
+     "grype": 600,
+     "imgscan&trivy": 234,
+     "only_imgscan_vs_trivy": [],
+     "only_trivy": [
+      "deb apt CVE-2011-3374",
+      "deb apt CVE-2026-109518",
+      "deb bash CVE-2022-3715",
+      "deb bash TEMP-0841856-B18BAF",
+      "deb bsdutils CVE-2022-0563",
+      "deb bsdutils CVE-2025-14104",
+      "deb bsdutils CVE-2026-13595",
+      "deb bsdutils CVE-2026-27456"
+     ],
+     "only_trivy_count": 818,
+     "only_imgscan_vs_trivy_count": 0,
+     "by_kind_vs_trivy": {
+      "deb": [
+       234,
+       1052,
+       234
+      ],
+      "apk": [
+       0,
+       0,
+       0
+      ],
+      "python": [
+       0,
+       0,
+       0
+      ],
+      "npm": [
+       0,
+       0,
+       0
+      ]
+     },
+     "imgscan&grype": 222,
+     "only_imgscan_vs_grype": [
+      "deb ca-certificates DLA-4485-1",
+      "deb ca-certificates DLA-4726-1",
+      "deb curl CVE-2025-9086",
+      "deb curl DLA-4213-1",
+      "deb libcurl4 CVE-2025-9086",
+      "deb libcurl4 DLA-4213-1",
+      "deb tzdata DLA-3972-1",
+      "deb tzdata DLA-4085-1"
+     ],
+     "only_grype": [
+      "deb apt CVE-2011-3374",
+      "deb bash CVE-2022-3715",
+      "deb bsdutils CVE-2022-0563",
+      "deb bsdutils CVE-2025-14104",
+      "deb bsdutils CVE-2026-13595",
+      "deb bsdutils CVE-2026-27456",
+      "deb bsdutils CVE-2026-3184",
+      "deb bsdutils CVE-2026-53613"
+     ],
+     "only_grype_count": 378,
+     "only_imgscan_vs_grype_count": 12,
+     "by_kind_vs_grype": {
+      "deb": [
+       234,
+       600,
+       222
+      ],
+      "apk": [
+       0,
+       0,
+       0
+      ],
+      "python": [
+       0,
+       0,
+       0
+      ],
+      "npm": [
+       0,
+       0,
+       0
+      ]
+     },
+     "all_three": 222,
+     "trivy&grype": 591
+    },
+    "packages": {
+     "imgscan": 142,
+     "trivy": 142,
+     "same_name_and_version": 142,
+     "same_name": 142,
+     "only_imgscan": [],
+     "only_imgscan_count": 0,
+     "only_trivy": [],
+     "only_trivy_count": 0,
+     "version_differs": []
+    },
+    "out_of_scope": {
+     "imgscan": {},
+     "trivy": {},
+     "grype": {}
+    },
+    "secrets": {
+     "imgscan": 0,
+     "trivy": 0,
+     "grype": null
+    }
+   }
+  },
+  {
+   "image": "nginx:alpine",
+   "slug": "nginx-alpine",
+   "digest": "nginx@sha256:25a0ee122bb000ec1286aa01f6dd34c8e01fb1a2c730e723398c513093cdc2c8",
+   "trap": false,
+   "os": "Alpine Linux v3.24",
+   "size": 29727232,
+   "layers": 8,
+   "seconds": {
+    "imgscan": 1.17,
+    "trivy": 1.86,
+    "grype": 4.03
+   },
+   "imgscan_seconds": {
+    "read": 0.572,
+    "match": 0.025,
+    "total": 0.599
+   },
+   "summary": {
+    "packages": 72,
+    "packages_by_kind": {
+     "apk": 72
+    },
+    "vulnerabilities": 19,
+    "vulnerable_packages": 4,
+    "by_severity": {
+     "CRITICAL": 0,
+     "HIGH": 3,
+     "MEDIUM": 9,
+     "LOW": 3,
+     "UNKNOWN": 4
+    },
+    "fixable": 19,
+    "invalid_versions": 0,
+    "os_advisories": true,
+    "secrets": 0,
+    "secrets_hidden": 0,
+    "checks": [
+     "IS001",
+     "IS007"
+    ],
+    "scanned_files": 982,
+    "skipped_test_files": 0,
+    "scanned_bytes": 20504198
+   },
+   "compare": {
+    "vulnerabilities": {
+     "imgscan": 19,
+     "trivy": 19,
+     "grype": 19,
+     "imgscan&trivy": 19,
+     "only_imgscan_vs_trivy": [],
+     "only_trivy": [],
+     "only_trivy_count": 0,
+     "only_imgscan_vs_trivy_count": 0,
+     "by_kind_vs_trivy": {
+      "deb": [
+       0,
+       0,
+       0
+      ],
+      "apk": [
+       19,
+       19,
+       19
+      ],
+      "python": [
+       0,
+       0,
+       0
+      ],
+      "npm": [
+       0,
+       0,
+       0
+      ]
+     },
+     "imgscan&grype": 19,
+     "only_imgscan_vs_grype": [],
+     "only_grype": [],
+     "only_grype_count": 0,
+     "only_imgscan_vs_grype_count": 0,
+     "by_kind_vs_grype": {
+      "deb": [
+       0,
+       0,
+       0
+      ],
+      "apk": [
+       19,
+       19,
+       19
+      ],
+      "python": [
+       0,
+       0,
+       0
+      ],
+      "npm": [
+       0,
+       0,
+       0
+      ]
+     },
+     "all_three": 19,
+     "trivy&grype": 19
+    },
+    "packages": {
+     "imgscan": 72,
+     "trivy": 72,
+     "same_name_and_version": 72,
+     "same_name": 72,
+     "only_imgscan": [],
+     "only_imgscan_count": 0,
+     "only_trivy": [],
+     "only_trivy_count": 0,
+     "version_differs": []
+    },
+    "out_of_scope": {
+     "imgscan": {},
+     "trivy": {},
+     "grype": {}
+    },
+    "secrets": {
+     "imgscan": 0,
+     "trivy": 0,
+     "grype": null
+    }
+   }
+  },
+  {
+   "image": "redis:7.0",
+   "slug": "redis-7.0",
+   "digest": "redis@sha256:352c1fdadc91926edda08f45aeb3f27f37194c2f14101229c0523a11195c96e3",
+   "trap": false,
+   "os": "Debian GNU/Linux 12 (bookworm)",
+   "size": 44549632,
+   "layers": 8,
+   "seconds": {
+    "imgscan": 1.59,
+    "trivy": 1.91,
+    "grype": 3.58
+   },
+   "imgscan_seconds": {
+    "read": 0.969,
+    "match": 0.111,
+    "total": 1.082
+   },
+   "summary": {
+    "packages": 89,
+    "packages_by_kind": {
+     "deb": 89
+    },
+    "vulnerabilities": 395,
+    "vulnerable_packages": 49,
+    "by_severity": {
+     "CRITICAL": 19,
+     "HIGH": 124,
+     "MEDIUM": 187,
+     "LOW": 32,
+     "UNKNOWN": 33
+    },
+    "fixable": 186,
+    "invalid_versions": 0,
+    "os_advisories": true,
+    "secrets": 0,
+    "secrets_hidden": 0,
+    "checks": [
+     "IS001",
+     "IS007",
+     "IS008"
+    ],
+    "scanned_files": 3309,
+    "skipped_test_files": 0,
+    "scanned_bytes": 59919196
+   },
+   "compare": {
+    "vulnerabilities": {
+     "imgscan": 395,
+     "trivy": 407,
+     "grype": 386,
+     "imgscan&trivy": 391,
+     "only_imgscan_vs_trivy": [
+      "deb libpam-modules CVE-2025-8941",
+      "deb libpam-modules-bin CVE-2025-8941",
+      "deb libpam-runtime CVE-2025-8941",
+      "deb libpam0g CVE-2025-8941"
+     ],
+     "only_trivy": [
+      "deb bash TEMP-0841856-B18BAF",
+      "deb liblzma5 TEMP-0000000-071C74",
+      "deb liblzma5 TEMP-0000000-6EAC3E",
+      "deb liblzma5 TEMP-0000000-BA0480",
+      "deb liblzma5 TEMP-1147318-639065",
+      "deb libseccomp2 TEMP-0000000-402D17",
+      "deb libseccomp2 TEMP-0000000-414660",
+      "deb libseccomp2 TEMP-0000000-43231F"
+     ],
+     "only_trivy_count": 16,
+     "only_imgscan_vs_trivy_count": 4,
+     "by_kind_vs_trivy": {
+      "deb": [
+       395,
+       407,
+       391
+      ],
+      "apk": [
+       0,
+       0,
+       0
+      ],
+      "python": [
+       0,
+       0,
+       0
+      ],
+      "npm": [
+       0,
+       0,
+       0
+      ]
+     },
+     "imgscan&grype": 386,
+     "only_imgscan_vs_grype": [
+      "deb liblzma5 DLA-4783-1",
+      "deb libpam-modules CVE-2025-8941",
+      "deb libpam-modules-bin CVE-2025-8941",
+      "deb libpam-runtime CVE-2025-8941",
+      "deb libpam0g CVE-2025-8941",
+      "deb tzdata DLA-4792-1",
+      "deb tzdata DLA-4854-1",
+      "deb tzdata DLA-4867-1"
+     ],
+     "only_grype": [],
+     "only_grype_count": 0,
+     "only_imgscan_vs_grype_count": 9,
+     "by_kind_vs_grype": {
+      "deb": [
+       395,
+       386,
+       386
+      ],
+      "apk": [
+       0,
+       0,
+       0
+      ],
+      "python": [
+       0,
+       0,
+       0
+      ],
+      "npm": [
+       0,
+       0,
+       0
+      ]
+     },
+     "all_three": 386,
+     "trivy&grype": 386
+    },
+    "packages": {
+     "imgscan": 89,
+     "trivy": 89,
+     "same_name_and_version": 89,
+     "same_name": 89,
+     "only_imgscan": [],
+     "only_imgscan_count": 0,
+     "only_trivy": [],
+     "only_trivy_count": 0,
+     "version_differs": []
+    },
+    "out_of_scope": {
+     "imgscan": {},
+     "trivy": {
+      "gobinary": 132
+     },
+     "grype": {
+      "binary": 15,
+      "go-module": 7
+     }
+    },
+    "secrets": {
+     "imgscan": 0,
+     "trivy": 0,
+     "grype": null
+    }
+   }
+  },
+  {
+   "image": "postgres:15-alpine",
+   "slug": "postgres-15-alpine",
+   "digest": "postgres@sha256:9b8a3e9df409af98166c2faa940273f65a7a09fe4d5639c12027106aaaf3f8c1",
+   "trap": false,
+   "os": "Alpine Linux v3.25",
+   "size": 118868992,
+   "layers": 10,
+   "seconds": {
+    "imgscan": 2.44,
+    "trivy": 4.57,
+    "grype": 8.17
+   },
+   "imgscan_seconds": {
+    "read": 1.883,
+    "match": 0.013,
+    "total": 1.898
+   },
+   "summary": {
+    "packages": 45,
+    "packages_by_kind": {
+     "apk": 45
+    },
+    "vulnerabilities": 12,
+    "vulnerable_packages": 3,
+    "by_severity": {
+     "CRITICAL": 0,
+     "HIGH": 3,
+     "MEDIUM": 6,
+     "LOW": 3,
+     "UNKNOWN": 0
+    },
+    "fixable": 12,
+    "invalid_versions": 0,
+    "os_advisories": true,
+    "secrets": 0,
+    "secrets_hidden": 0,
+    "checks": [
+     "IS001",
+     "IS007"
+    ],
+    "scanned_files": 2832,
+    "skipped_test_files": 12,
+    "scanned_bytes": 51761139
+   },
+   "compare": {
+    "vulnerabilities": {
+     "imgscan": 12,
+     "trivy": 13,
+     "grype": 13,
+     "imgscan&trivy": 12,
+     "only_imgscan_vs_trivy": [],
+     "only_trivy": [
+      "apk krb5-libs CVE-2026-155441"
+     ],
+     "only_trivy_count": 1,
+     "only_imgscan_vs_trivy_count": 0,
+     "by_kind_vs_trivy": {
+      "deb": [
+       0,
+       0,
+       0
+      ],
+      "apk": [
+       12,
+       13,
+       12
+      ],
+      "python": [
+       0,
+       0,
+       0
+      ],
+      "npm": [
+       0,
+       0,
+       0
+      ]
+     },
+     "imgscan&grype": 12,
+     "only_imgscan_vs_grype": [],
+     "only_grype": [
+      "apk krb5-libs CVE-2026-155441"
+     ],
+     "only_grype_count": 1,
+     "only_imgscan_vs_grype_count": 0,
+     "by_kind_vs_grype": {
+      "deb": [
+       0,
+       0,
+       0
+      ],
+      "apk": [
+       12,
+       13,
+       12
+      ],
+      "python": [
+       0,
+       0,
+       0
+      ],
+      "npm": [
+       0,
+       0,
+       0
+      ]
+     },
+     "all_three": 12,
+     "trivy&grype": 13
+    },
+    "packages": {
+     "imgscan": 45,
+     "trivy": 45,
+     "same_name_and_version": 45,
+     "same_name": 45,
+     "only_imgscan": [],
+     "only_imgscan_count": 0,
+     "only_trivy": [],
+     "only_trivy_count": 0,
+     "version_differs": []
+    },
+    "out_of_scope": {
+     "imgscan": {},
+     "trivy": {
+      "gobinary": 66
+     },
+     "grype": {}
+    },
+    "secrets": {
+     "imgscan": 0,
+     "trivy": 0,
+     "grype": null
+    }
+   }
+  },
+  {
+   "image": "httpd:2.4",
+   "slug": "httpd-2.4",
+   "digest": "httpd@sha256:b331fa0fc25d9362650f51e6476c6438c3d6964692341e29c1fb5e519c1ad376",
+   "trap": false,
+   "os": "Debian GNU/Linux 13 (trixie)",
+   "size": 47797248,
+   "layers": 6,
+   "seconds": {
+    "imgscan": 1.47,
+    "trivy": 2.51,
+    "grype": 3.98
+   },
+   "imgscan_seconds": {
+    "read": 0.912,
+    "match": 0.072,
+    "total": 0.986
+   },
+   "summary": {
+    "packages": 112,
+    "packages_by_kind": {
+     "deb": 112
+    },
+    "vulnerabilities": 347,
+    "vulnerable_packages": 54,
+    "by_severity": {
+     "CRITICAL": 14,
+     "HIGH": 119,
+     "MEDIUM": 113,
+     "LOW": 18,
+     "UNKNOWN": 83
+    },
+    "fixable": 0,
+    "invalid_versions": 0,
+    "os_advisories": true,
+    "secrets": 0,
+    "secrets_hidden": 0,
+    "checks": [
+     "IS001",
+     "IS007",
+     "IS008",
+     "IS010"
+    ],
+    "scanned_files": 3620,
+    "skipped_test_files": 1,
+    "scanned_bytes": 78310116
+   },
+   "compare": {
+    "vulnerabilities": {
+     "imgscan": 347,
+     "trivy": 356,
+     "grype": 341,
+     "imgscan&trivy": 341,
+     "only_imgscan_vs_trivy": [
+      "deb libpam-modules CVE-2025-8941",
+      "deb libpam-modules-bin CVE-2025-8941",
+      "deb libpam-runtime CVE-2025-8941",
+      "deb libpam0g CVE-2025-8941",
+      "deb librtmp1 CVE-2026-112060",
+      "deb librtmp1 CVE-2026-112061"
+     ],
+     "only_trivy": [
+      "deb bash TEMP-0841856-B18BAF",
+      "deb liblzma5 TEMP-0000000-071C74",
+      "deb liblzma5 TEMP-0000000-6EAC3E",
+      "deb liblzma5 TEMP-0000000-BA0480",
+      "deb libseccomp2 TEMP-0000000-402D17",
+      "deb libseccomp2 TEMP-0000000-414660",
+      "deb libseccomp2 TEMP-0000000-43231F",
+      "deb libseccomp2 TEMP-0000000-AE2C66"
+     ],
+     "only_trivy_count": 15,
+     "only_imgscan_vs_trivy_count": 6,
+     "by_kind_vs_trivy": {
+      "deb": [
+       347,
+       356,
+       341
+      ],
+      "apk": [
+       0,
+       0,
+       0
+      ],
+      "python": [
+       0,
+       0,
+       0
+      ],
+      "npm": [
+       0,
+       0,
+       0
+      ]
+     },
+     "imgscan&grype": 341,
+     "only_imgscan_vs_grype": [
+      "deb libpam-modules CVE-2025-8941",
+      "deb libpam-modules-bin CVE-2025-8941",
+      "deb libpam-runtime CVE-2025-8941",
+      "deb libpam0g CVE-2025-8941",
+      "deb librtmp1 CVE-2026-112060",
+      "deb librtmp1 CVE-2026-112061"
+     ],
+     "only_grype": [],
+     "only_grype_count": 0,
+     "only_imgscan_vs_grype_count": 6,
+     "by_kind_vs_grype": {
+      "deb": [
+       347,
+       341,
+       341
+      ],
+      "apk": [
+       0,
+       0,
+       0
+      ],
+      "python": [
+       0,
+       0,
+       0
+      ],
+      "npm": [
+       0,
+       0,
+       0
+      ]
+     },
+     "all_three": 341,
+     "trivy&grype": 341
+    },
+    "packages": {
+     "imgscan": 112,
+     "trivy": 112,
+     "same_name_and_version": 112,
+     "same_name": 112,
+     "only_imgscan": [],
+     "only_imgscan_count": 0,
+     "only_trivy": [],
+     "only_trivy_count": 0,
+     "version_differs": []
+    },
+    "out_of_scope": {
+     "imgscan": {},
+     "trivy": {},
+     "grype": {
+      "binary": 2
+     }
+    },
+    "secrets": {
+     "imgscan": 0,
+     "trivy": 0,
+     "grype": null
+    }
+   }
+  },
+  {
+   "image": "memcached:1.6",
+   "slug": "memcached-1.6",
+   "digest": "memcached@sha256:fce598f726146a40c2861443dc3d2f712a8299a6974bf9e0a35e17e31f5ae07d",
+   "trap": false,
+   "os": "Debian GNU/Linux 13 (trixie)",
+   "size": 34494976,
+   "layers": 6,
+   "seconds": {
+    "imgscan": 1.24,
+    "trivy": 1.35,
+    "grype": 3.33
+   },
+   "imgscan_seconds": {
+    "read": 0.638,
+    "match": 0.066,
+    "total": 0.705
+   },
+   "summary": {
+    "packages": 82,
+    "packages_by_kind": {
+     "deb": 82
+    },
+    "vulnerabilities": 193,
+    "vulnerable_packages": 42,
+    "by_severity": {
+     "CRITICAL": 4,
+     "HIGH": 61,
+     "MEDIUM": 70,
+     "LOW": 13,
+     "UNKNOWN": 45
+    },
+    "fixable": 0,
+    "invalid_versions": 0,
+    "os_advisories": true,
+    "secrets": 0,
+    "secrets_hidden": 0,
+    "checks": [
+     "IS007",
+     "IS008"
+    ],
+    "scanned_files": 2743,
+    "skipped_test_files": 0,
+    "scanned_bytes": 55870845
+   },
+   "compare": {
+    "vulnerabilities": {
+     "imgscan": 193,
+     "trivy": 204,
+     "grype": 189,
+     "imgscan&trivy": 189,
+     "only_imgscan_vs_trivy": [
+      "deb libpam-modules CVE-2025-8941",
+      "deb libpam-modules-bin CVE-2025-8941",
+      "deb libpam-runtime CVE-2025-8941",
+      "deb libpam0g CVE-2025-8941"
+     ],
+     "only_trivy": [
+      "deb bash TEMP-0841856-B18BAF",
+      "deb liblzma5 TEMP-0000000-071C74",
+      "deb liblzma5 TEMP-0000000-6EAC3E",
+      "deb liblzma5 TEMP-0000000-BA0480",
+      "deb libseccomp2 TEMP-0000000-402D17",
+      "deb libseccomp2 TEMP-0000000-414660",
+      "deb libseccomp2 TEMP-0000000-43231F",
+      "deb libseccomp2 TEMP-0000000-AE2C66"
+     ],
+     "only_trivy_count": 15,
+     "only_imgscan_vs_trivy_count": 4,
+     "by_kind_vs_trivy": {
+      "deb": [
+       193,
+       204,
+       189
+      ],
+      "apk": [
+       0,
+       0,
+       0
+      ],
+      "python": [
+       0,
+       0,
+       0
+      ],
+      "npm": [
+       0,
+       0,
+       0
+      ]
+     },
+     "imgscan&grype": 189,
+     "only_imgscan_vs_grype": [
+      "deb libpam-modules CVE-2025-8941",
+      "deb libpam-modules-bin CVE-2025-8941",
+      "deb libpam-runtime CVE-2025-8941",
+      "deb libpam0g CVE-2025-8941"
+     ],
+     "only_grype": [],
+     "only_grype_count": 0,
+     "only_imgscan_vs_grype_count": 4,
+     "by_kind_vs_grype": {
+      "deb": [
+       193,
+       189,
+       189
+      ],
+      "apk": [
+       0,
+       0,
+       0
+      ],
+      "python": [
+       0,
+       0,
+       0
+      ],
+      "npm": [
+       0,
+       0,
+       0
+      ]
+     },
+     "all_three": 189,
+     "trivy&grype": 189
+    },
+    "packages": {
+     "imgscan": 82,
+     "trivy": 82,
+     "same_name_and_version": 82,
+     "same_name": 82,
+     "only_imgscan": [],
+     "only_imgscan_count": 0,
+     "only_trivy": [],
+     "only_trivy_count": 0,
+     "version_differs": []
+    },
+    "out_of_scope": {
+     "imgscan": {},
+     "trivy": {},
+     "grype": {}
+    },
+    "secrets": {
+     "imgscan": 0,
+     "trivy": 0,
+     "grype": null
+    }
+   }
+  },
+  {
+   "image": "haproxy:2.8",
+   "slug": "haproxy-2.8",
+   "digest": "haproxy@sha256:ed00bd03b843df532fd6d7664d81890d6d61e57c7b0b54832e929584755961cf",
+   "trap": false,
+   "os": "Debian GNU/Linux 13 (trixie)",
+   "size": 42128384,
+   "layers": 6,
+   "seconds": {
+    "imgscan": 1.36,
+    "trivy": 2.15,
+    "grype": 3.49
+   },
+   "imgscan_seconds": {
+    "read": 0.8,
+    "match": 0.056,
+    "total": 0.857
+   },
+   "summary": {
+    "packages": 83,
+    "packages_by_kind": {
+     "deb": 83
+    },
+    "vulnerabilities": 189,
+    "vulnerable_packages": 40,
+    "by_severity": {
+     "CRITICAL": 4,
+     "HIGH": 58,
+     "MEDIUM": 72,
+     "LOW": 13,
+     "UNKNOWN": 42
+    },
+    "fixable": 0,
+    "invalid_versions": 0,
+    "os_advisories": true,
+    "secrets": 0,
+    "secrets_hidden": 0,
+    "checks": [
+     "IS007",
+     "IS008",
+     "IS010"
+    ],
+    "scanned_files": 2919,
+    "skipped_test_files": 1,
+    "scanned_bytes": 56800510
+   },
+   "compare": {
+    "vulnerabilities": {
+     "imgscan": 189,
+     "trivy": 200,
+     "grype": 185,
+     "imgscan&trivy": 185,
+     "only_imgscan_vs_trivy": [
+      "deb libpam-modules CVE-2025-8941",
+      "deb libpam-modules-bin CVE-2025-8941",
+      "deb libpam-runtime CVE-2025-8941",
+      "deb libpam0g CVE-2025-8941"
+     ],
+     "only_trivy": [
+      "deb bash TEMP-0841856-B18BAF",
+      "deb liblzma5 TEMP-0000000-071C74",
+      "deb liblzma5 TEMP-0000000-6EAC3E",
+      "deb liblzma5 TEMP-0000000-BA0480",
+      "deb libseccomp2 TEMP-0000000-402D17",
+      "deb libseccomp2 TEMP-0000000-414660",
+      "deb libseccomp2 TEMP-0000000-43231F",
+      "deb libseccomp2 TEMP-0000000-AE2C66"
+     ],
+     "only_trivy_count": 15,
+     "only_imgscan_vs_trivy_count": 4,
+     "by_kind_vs_trivy": {
+      "deb": [
+       189,
+       200,
+       185
+      ],
+      "apk": [
+       0,
+       0,
+       0
+      ],
+      "python": [
+       0,
+       0,
+       0
+      ],
+      "npm": [
+       0,
+       0,
+       0
+      ]
+     },
+     "imgscan&grype": 185,
+     "only_imgscan_vs_grype": [
+      "deb libpam-modules CVE-2025-8941",
+      "deb libpam-modules-bin CVE-2025-8941",
+      "deb libpam-runtime CVE-2025-8941",
+      "deb libpam0g CVE-2025-8941"
+     ],
+     "only_grype": [],
+     "only_grype_count": 0,
+     "only_imgscan_vs_grype_count": 4,
+     "by_kind_vs_grype": {
+      "deb": [
+       189,
+       185,
+       185
+      ],
+      "apk": [
+       0,
+       0,
+       0
+      ],
+      "python": [
+       0,
+       0,
+       0
+      ],
+      "npm": [
+       0,
+       0,
+       0
+      ]
+     },
+     "all_three": 185,
+     "trivy&grype": 185
+    },
+    "packages": {
+     "imgscan": 83,
+     "trivy": 83,
+     "same_name_and_version": 83,
+     "same_name": 83,
+     "only_imgscan": [],
+     "only_imgscan_count": 0,
+     "only_trivy": [],
+     "only_trivy_count": 0,
+     "version_differs": []
+    },
+    "out_of_scope": {
+     "imgscan": {},
+     "trivy": {},
+     "grype": {
+      "binary": 2
+     }
+    },
+    "secrets": {
+     "imgscan": 0,
+     "trivy": 0,
+     "grype": null
+    }
+   }
+  },
+  {
+   "image": "golang:1.22-alpine",
+   "slug": "golang-1.22-alpine",
+   "digest": "golang@sha256:1699c10032ca2582ec89a24a1312d986a3f094aed3d5c1147b19880afe40e052",
+   "trap": false,
+   "os": "Alpine Linux v3.21",
+   "size": 73572352,
+   "layers": 5,
+   "seconds": {
+    "imgscan": 2.54,
+    "trivy": 2.38,
+    "grype": 6.2
+   },
+   "imgscan_seconds": {
+    "read": 2.02,
+    "match": 0.01,
+    "total": 2.035
+   },
+   "summary": {
+    "packages": 16,
+    "packages_by_kind": {
+     "apk": 16
+    },
+    "vulnerabilities": 109,
+    "vulnerable_packages": 8,
+    "by_severity": {
+     "CRITICAL": 10,
+     "HIGH": 45,
+     "MEDIUM": 31,
+     "LOW": 16,
+     "UNKNOWN": 7
+    },
+    "fixable": 109,
+    "invalid_versions": 0,
+    "os_advisories": true,
+    "secrets": 1,
+    "secrets_hidden": 0,
+    "checks": [
+     "IS001",
+     "IS007"
+    ],
+    "scanned_files": 5055,
+    "skipped_test_files": 8063,
+    "scanned_bytes": 72210700
+   },
+   "compare": {
+    "vulnerabilities": {
+     "imgscan": 109,
+     "trivy": 109,
+     "grype": 111,
+     "imgscan&trivy": 109,
+     "only_imgscan_vs_trivy": [],
+     "only_trivy": [],
+     "only_trivy_count": 0,
+     "only_imgscan_vs_trivy_count": 0,
+     "by_kind_vs_trivy": {
+      "deb": [
+       0,
+       0,
+       0
+      ],
+      "apk": [
+       109,
+       109,
+       109
+      ],
+      "python": [
+       0,
+       0,
+       0
+      ],
+      "npm": [
+       0,
+       0,
+       0
+      ]
+     },
+     "imgscan&grype": 108,
+     "only_imgscan_vs_grype": [
+      "apk zlib CVE-2026-22184"
+     ],
+     "only_grype": [
+      "apk busybox CVE-2025-60876",
+      "apk busybox-binsh CVE-2025-60876",
+      "apk ssl_client CVE-2025-60876"
+     ],
+     "only_grype_count": 3,
+     "only_imgscan_vs_grype_count": 1,
+     "by_kind_vs_grype": {
+      "deb": [
+       0,
+       0,
+       0
+      ],
+      "apk": [
+       109,
+       111,
+       108
+      ],
+      "python": [
+       0,
+       0,
+       0
+      ],
+      "npm": [
+       0,
+       0,
+       0
+      ]
+     },
+     "all_three": 108,
+     "trivy&grype": 108
+    },
+    "packages": {
+     "imgscan": 16,
+     "trivy": 17,
+     "same_name_and_version": 16,
+     "same_name": 16,
+     "only_imgscan": [],
+     "only_imgscan_count": 0,
+     "only_trivy": [
+      "npm d3-pprof 2.0.0"
+     ],
+     "only_trivy_count": 1,
+     "version_differs": []
+    },
+    "out_of_scope": {
+     "imgscan": {},
+     "trivy": {
+      "gobinary": 1368
+     },
+     "grype": {
+      "binary": 90,
+      "go-module": 188
+     }
+    },
+    "secrets": {
+     "imgscan": 1,
+     "trivy": 0,
+     "grype": null
+    }
+   }
+  },
+  {
+   "image": "imgscan-trap:1.0",
+   "slug": "imgscan-trap-1.0",
+   "digest": "",
+   "trap": true,
+   "os": "Debian GNU/Linux 12 (bookworm)",
+   "size": 65036288,
+   "layers": 15,
+   "seconds": {
+    "imgscan": 2.24,
+    "trivy": 2.88,
+    "grype": 4.31
+   },
+   "imgscan_seconds": {
+    "read": 1.395,
+    "match": 0.306,
+    "total": 1.703
+   },
+   "summary": {
+    "packages": 130,
+    "packages_by_kind": {
+     "deb": 105,
+     "npm": 1,
+     "python": 24
+    },
+    "vulnerabilities": 419,
+    "vulnerable_packages": 64,
+    "by_severity": {
+     "CRITICAL": 9,
+     "HIGH": 117,
+     "MEDIUM": 217,
+     "LOW": 27,
+     "UNKNOWN": 49
+    },
+    "fixable": 47,
+    "invalid_versions": 0,
+    "os_advisories": true,
+    "secrets": 7,
+    "secrets_hidden": 3,
+    "checks": [
+     "IS001",
+     "IS002",
+     "IS003",
+     "IS006",
+     "IS007",
+     "IS008",
+     "IS009",
+     "IS010",
+     "IS011"
+    ],
+    "scanned_files": 5795,
+    "skipped_test_files": 6,
+    "scanned_bytes": 100125640
+   },
+   "compare": {
+    "vulnerabilities": {
+     "imgscan": 411,
+     "trivy": 414,
+     "grype": 397,
+     "imgscan&trivy": 398,
+     "only_imgscan_vs_trivy": [
+      "deb libpam-modules CVE-2025-8941",
+      "deb libpam-modules-bin CVE-2025-8941",
+      "deb libpam-runtime CVE-2025-8941",
+      "deb libpam0g CVE-2025-8941",
+      "python certifi CVE-2026-144304",
+      "python msgpack CVE-2026-114613",
+      "python msgpack CVE-2026-57585",
+      "python pygments CVE-2026-4539"
+     ],
+     "only_trivy": [
+      "deb bash TEMP-0841856-B18BAF",
+      "deb liblzma5 TEMP-0000000-071C74",
+      "deb liblzma5 TEMP-0000000-6EAC3E",
+      "deb liblzma5 TEMP-0000000-BA0480",
+      "deb libseccomp2 TEMP-0000000-402D17",
+      "deb libseccomp2 TEMP-0000000-414660",
+      "deb libseccomp2 TEMP-0000000-43231F",
+      "deb libseccomp2 TEMP-0000000-AE2C66"
+     ],
+     "only_trivy_count": 16,
+     "only_imgscan_vs_trivy_count": 13,
+     "by_kind_vs_trivy": {
+      "deb": [
+       372,
+       383,
+       368
+      ],
+      "apk": [
+       0,
+       0,
+       0
+      ],
+      "python": [
+       34,
+       25,
+       25
+      ],
+      "npm": [
+       5,
+       6,
+       5
+      ]
+     },
+     "imgscan&grype": 397,
+     "only_imgscan_vs_grype": [
+      "deb libpam-modules CVE-2025-8941",
+      "deb libpam-modules-bin CVE-2025-8941",
+      "deb libpam-runtime CVE-2025-8941",
+      "deb libpam0g CVE-2025-8941",
+      "deb zlib1g CVE-2023-45853",
+      "python certifi CVE-2026-144304",
+      "python msgpack CVE-2026-114613",
+      "python msgpack CVE-2026-57585"
+     ],
+     "only_grype": [],
+     "only_grype_count": 0,
+     "only_imgscan_vs_grype_count": 14,
+     "by_kind_vs_grype": {
+      "deb": [
+       372,
+       367,
+       367
+      ],
+      "apk": [
+       0,
+       0,
+       0
+      ],
+      "python": [
+       34,
+       25,
+       25
+      ],
+      "npm": [
+       5,
+       5,
+       5
+      ]
+     },
+     "all_three": 397,
+     "trivy&grype": 397
+    },
+    "packages": {
+     "imgscan": 130,
+     "trivy": 112,
+     "same_name_and_version": 112,
+     "same_name": 112,
+     "only_imgscan": [
+      "python cachecontrol 0.14.1",
+      "python distlib 0.3.9",
+      "python distro 1.9.0",
+      "python msgpack 1.1.0",
+      "python packaging 24.2",
+      "python platformdirs 4.3.6",
+      "python pygments 2.18.0",
+      "python pyproject-hooks 1.2.0"
+     ],
+     "only_imgscan_count": 14,
+     "only_trivy": [],
+     "only_trivy_count": 0,
+     "version_differs": [
+      "python certifi 2024.8.30,2026.11.20 vs 2026.11.20",
+      "python idna 2.7,3.10 vs 2.7",
+      "python requests 2.19.1,2.32.3 vs 2.19.1",
+      "python urllib3 1.23,1.26.20 vs 1.23"
+     ]
+    },
+    "out_of_scope": {
+     "imgscan": {},
+     "trivy": {},
+     "grype": {
+      "binary": 15
+     }
+    },
+    "secrets": {
+     "imgscan": 7,
+     "trivy": 6,
+     "grype": null
+    }
+   }
+  }
+ ],
+ "skipped": [],
+ "totals": {
+  "images": 20,
+  "packages": {
+   "imgscan": 1900,
+   "trivy": 1863,
+   "same_name_and_version": 1860,
+   "same_name": 1834
+  },
+  "vulnerabilities": {
+   "imgscan": 3341,
+   "trivy": 4625,
+   "grype": 3838,
+   "imgscan&trivy": 3197,
+   "imgscan&grype": 3222,
+   "trivy&grype": 3748,
+   "all_three": 3169,
+   "jaccard_imgscan_trivy": 0.6704,
+   "jaccard_imgscan_grype": 0.8143,
+   "jaccard_trivy_grype": 0.7949,
+   "by_kind_vs_trivy": {
+    "deb": [
+     2902,
+     4227,
+     2801
+    ],
+    "apk": [
+     268,
+     270,
+     268
+    ],
+    "python": [
+     63,
+     20,
+     20
+    ],
+    "npm": [
+     108,
+     108,
+     108
+    ]
+   }
+  },
+  "out_of_scope": {
+   "trivy": 1566,
+   "grype": 443
+  },
+  "seconds": {
+   "imgscan": {
+    "median": 1.47,
+    "total": 30.1
+   },
+   "trivy": {
+    "median": 1.89,
+    "total": 46.0
+   },
+   "grype": {
+    "median": 3.56,
+    "total": 81.5
+   }
+  }
+ },
+ "trap": {
+  "imgscan": {
+   "vulnerable_packages": [
+    3,
+    3
+   ],
+   "secrets": [
+    7,
+    7
+   ],
+   "deleted_secrets": [
+    3,
+    3
+   ],
+   "missed_secrets": [],
+   "checks": [
+    9,
+    9
+   ],
+   "missed_checks": []
+  },
+  "trivy": {
+   "vulnerable_packages": [
+    3,
+    3
+   ],
+   "secrets": [
+    6,
+    7
+   ],
+   "deleted_secrets": [
+    3,
+    3
+   ],
+   "missed_secrets": [
+    "docker-auth /root/.docker/config.json"
+   ]
+  },
+  "grype": {
+   "vulnerable_packages": [
+    3,
+    3
+   ]
+  }
+ }
+}
