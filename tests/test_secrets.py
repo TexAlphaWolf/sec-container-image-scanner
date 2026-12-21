@@ -53,6 +53,17 @@ def test_what_is_not_a_secret() -> None:
     assert secrets.scan("bin/x", 0, b"\x00\x01" + tokens()["github"].encode()) == []
 
 
+def test_private_key_rule_is_linear() -> None:
+    import time
+
+    evil = b"-----BEGIN PRIVATE KEY-----\n-: " + b"\r\n-: " * 20000
+    t0 = time.perf_counter()
+    assert secrets.scan("app/k", 0, evil) == []
+    assert time.perf_counter() - t0 < 1.0
+    header = "-----BEGIN " + "ENCRYPTED PRIVATE KEY-----\r\nProc-Type: 4,ENCRYPTED\r\nDEK-Info: AES-128-CBC,AB\r\n\r\n"
+    assert found(header + "A" * 30 + "b" * 40) == ["private-key"]
+
+
 def test_collector_dedupes_and_marks_deleted_files() -> None:
     c = secrets.Collector(skip=("usr/share/",))
     t = tokens(5)

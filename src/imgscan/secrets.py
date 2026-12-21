@@ -116,7 +116,7 @@ RULES: tuple[Rule, ...] = (
         (b"PRIVATE KEY",),
         re.compile(
             rb"-----BEGIN ((?:RSA |EC |DSA |OPENSSH |ENCRYPTED |PGP )?PRIVATE KEY(?: BLOCK)?)-----\r?\n"
-            rb"(?:[A-Za-z0-9-]+: [^\n]*\r?\n)*\r?\n?[A-Za-z0-9+/=]{64}"
+            rb"(?:[A-Za-z0-9-]+: [^\r\n]*\r?\n)*\r?\n?[A-Za-z0-9+/=]{64}"
         ),
         1,
     ),
